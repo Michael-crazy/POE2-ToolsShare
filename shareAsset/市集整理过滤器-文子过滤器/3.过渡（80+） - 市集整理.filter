@@ -4627,18 +4627,9 @@ Show # 国服市集分档 - Mark of Silas（0.151D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Crimson Silver（0.0729D/件）
-    Class "Stackable Currency"
-    BaseType == "Crimson Silver"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
 Show # 赛季通货 - 征服者联盟 - 全部新增通货（价格待开服后分档）
     Class "Stackable Currency"
-    BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Crimson Copper" "Scarlet Hide" "Incurable Hide" "Undying Hide" "Crimson Leather" "Vermilion Gold" "Auric Gold" "Eternal Gold" "Crimson Silver" "Raw Bloodstone" "Bloodvial of Komaki" "Bloodvial of Eldra" "Bloodvial of Rithva" "Bloodvial of Sevira" "Mark of Silas"
+    BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Scarlet Hide" "Incurable Hide" "Undying Hide" "Vermilion Gold" "Auric Gold" "Eternal Gold" "Raw Bloodstone" "Bloodvial of Komaki" "Bloodvial of Eldra" "Bloodvial of Rithva" "Bloodvial of Sevira" "Mark of Silas"
     SetTextColor 255 0 255 #混沌色
     SetBorderColor 255 0 255 #混沌色
     SetFontSize 45 #混沌色
