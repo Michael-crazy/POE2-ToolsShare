@@ -1357,7 +1357,7 @@ Show # 国服市集分档 - The Greatwolf's Rune of Willpower（0.0536D/件）
 
 Show # 特殊通货 - 符文 - 可捡符文
     Class "Augment"
-    BaseType == "Rebirth Rune" "Inspiration Rune" "Rune of Liberation" "Countess Seske's Rune of Archery" "Robust Rune" "The Greatwolf's Rune of Claws" "Lesser Robust Rune" "Saqawal's Rune of Memory" "Warding Rune of Disintegration" "Warding Rune of Heart" "Ancient Rune of the Titan" "Betrayal of Aldur" "Warding Rune of Nourishment" "The Greatwolf's Rune of Willpower" "Rune of Culmination" "Fenumus' Rune of Draining" "Courtesan Mannan's Rune of Cruelty" "Greater Charging Rune" "Craiceann's Rune of Warding" "Fenumus' Rune of Spinning" "Thane Grannell's Rune of Mastery" "Breath of Aldur" "Greater Rune of Nobility" "Ire of Aldur" "Ancient Rune of Decay" "Warding Rune of Annihilation" "Rune of the Prism" "Warding Rune of Salvaging" "Warding Rune of Glancing" "Iron Rune" "Rune of Reach" "Warding Rune of Bodyguards" "Warding Rune of Obsession" "Ancient Rune of Dueling" "Craiceann's Rune of Recovery" "Rune of Consistency" "Lesser Inspiration Rune" "Ward Rune" "Rune of Accumulation" "Rune of Vitality" "Greater Iron Rune"
+    BaseType == "Rebirth Rune" "Inspiration Rune" "Rune of Liberation" "Countess Seske's Rune of Archery" "Robust Rune" "The Greatwolf's Rune of Claws" "Lesser Robust Rune" "Saqawal's Rune of Memory" "Warding Rune of Disintegration" "Warding Rune of Heart" "Ancient Rune of the Titan" "Betrayal of Aldur" "Warding Rune of Nourishment" "The Greatwolf's Rune of Willpower" "Rune of Culmination" "Fenumus' Rune of Draining" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Fenumus' Rune of Spinning" "Thane Grannell's Rune of Mastery" "Breath of Aldur" "Ire of Aldur" "Ancient Rune of Decay" "Warding Rune of Annihilation" "Rune of the Prism" "Warding Rune of Salvaging" "Warding Rune of Glancing" "Iron Rune" "Rune of Reach" "Warding Rune of Bodyguards" "Warding Rune of Obsession" "Ancient Rune of Dueling" "Craiceann's Rune of Recovery" "Rune of Consistency" "Lesser Inspiration Rune" "Ward Rune" "Rune of Accumulation" "Rune of Vitality"
     SetTextColor 200 200 0 # 低阶价值色
     SetBackgroundColor 73 56 42 255 # 低阶价值色
     SetBorderColor 255 128 0 # 低阶价值色
@@ -1666,10 +1666,8 @@ Show # 国服市集分档 - Greater Robust Rune（0.076D/件）
 Show # 特殊通货 - 符文 - 高阶符文
     Class "Augment" 
     BaseType "Greater "
-    SetTextColor 0 0 0 #污秽改造色
-    SetBackgroundColor 127 235 48 #污秽改造色
-    SetBorderColor 128 0 0 #污秽改造色
-    SetFontSize 41 #污秽改造色
+    SetBorderColor 180 96 0 160 #蜕变色
+    SetFontSize 39 #蜕变色
     DisableDropSound True
 
 
@@ -4505,30 +4503,24 @@ Hide # 地图类 - 升华试炼物品 - 巨灵之币
     DisableDropSound True
     CustomAlertSound "文子过滤音效\圣殿探查.mp3"
 
-Hide # 地图类 - 升华试炼物品 - 最后通牒雕刻80级
+Show # 地图类 - 升华试炼物品 - 最后通牒雕刻80级
     Class "Inscribed Ultimatum"
     ItemLevel >= 80
-    SetTextColor 100 255 155 #红门碎片色
-    SetBorderColor 100 255 155 180 #红门碎片色
-    SetFontSize 40 #绿门碎片色
+    SetBorderColor 180 96 0 160 #蜕变色
+    SetFontSize 39 #蜕变色
     DisableDropSound True
 
 Show # 地图类 - 升华试炼物品 - 最后通牒雕刻75级
     Class "Inscribed Ultimatum"
     ItemLevel = 75
-    SetTextColor 255 255 0 #绿门碎片色
-    SetBorderColor 0 255 0 #绿门碎片色
-    SetFontSize 40 #绿门碎片色
+    SetBorderColor 180 96 0 160 #蜕变色
+    SetFontSize 39 #蜕变色
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\最后通牒.mp3"
-    MinimapIcon 1 Yellow Star
-    PlayEffect Yellow
 
-Hide # 地图类 - 升华试炼物品 - 最后通牒雕刻
+Show # 地图类 - 升华试炼物品 - 最后通牒雕刻
     Class "Inscribed Ultimatum"
-    SetTextColor 100 255 155 #红门碎片色
-    SetBorderColor 100 255 155 180 #红门碎片色
-    SetFontSize 45 #红门碎片色
+    SetBorderColor 180 96 0 160 #蜕变色
+    SetFontSize 39 #蜕变色
     DisableDropSound True
 
 Show # 地图类 - 升华试炼物品 - 高价暗金遗物
