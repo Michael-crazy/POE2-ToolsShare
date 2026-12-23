@@ -1357,7 +1357,7 @@ Show # 国服市集分档 - The Greatwolf's Rune of Willpower（0.0536D/件）
 
 Show # 特殊通货 - 符文 - 可捡符文
     Class "Augment"
-    BaseType == "Rebirth Rune" "Inspiration Rune" "Rune of Liberation" "Countess Seske's Rune of Archery" "Robust Rune" "The Greatwolf's Rune of Claws" "Lesser Robust Rune" "Saqawal's Rune of Memory" "Warding Rune of Disintegration" "Warding Rune of Heart" "Ancient Rune of the Titan" "Betrayal of Aldur" "Warding Rune of Nourishment" "The Greatwolf's Rune of Willpower" "Rune of Culmination" "Fenumus' Rune of Draining" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Fenumus' Rune of Spinning" "Thane Grannell's Rune of Mastery" "Breath of Aldur" "Ire of Aldur" "Ancient Rune of Decay" "Warding Rune of Annihilation" "Rune of the Prism" "Warding Rune of Salvaging" "Warding Rune of Glancing" "Iron Rune" "Rune of Reach" "Warding Rune of Bodyguards" "Warding Rune of Obsession" "Ancient Rune of Dueling" "Craiceann's Rune of Recovery" "Rune of Consistency" "Lesser Inspiration Rune" "Ward Rune" "Rune of Accumulation" "Rune of Vitality"
+    BaseType == "Rebirth Rune" "Inspiration Rune" "Rune of Liberation" "Countess Seske's Rune of Archery" "Robust Rune" "The Greatwolf's Rune of Claws" "Lesser Robust Rune" "Saqawal's Rune of Memory" "Warding Rune of Disintegration" "Warding Rune of Heart" "Ancient Rune of the Titan" "Betrayal of Aldur" "Warding Rune of Nourishment" "The Greatwolf's Rune of Willpower" "Rune of Culmination" "Fenumus' Rune of Draining" "Courtesan Mannan's Rune of Cruelty" "Greater Charging Rune" "Craiceann's Rune of Warding" "Fenumus' Rune of Spinning" "Thane Grannell's Rune of Mastery" "Breath of Aldur" "Greater Rune of Nobility" "Ire of Aldur" "Ancient Rune of Decay" "Warding Rune of Annihilation" "Rune of the Prism" "Warding Rune of Salvaging" "Warding Rune of Glancing" "Iron Rune" "Rune of Reach" "Warding Rune of Bodyguards" "Warding Rune of Obsession" "Ancient Rune of Dueling" "Craiceann's Rune of Recovery" "Rune of Consistency" "Lesser Inspiration Rune" "Ward Rune" "Rune of Accumulation" "Rune of Vitality" "Greater Iron Rune"
     SetTextColor 200 200 0 # 低阶价值色
     SetBackgroundColor 73 56 42 255 # 低阶价值色
     SetBorderColor 255 128 0 # 低阶价值色
@@ -1666,8 +1666,10 @@ Show # 国服市集分档 - Greater Robust Rune（0.076D/件）
 Show # 特殊通货 - 符文 - 高阶符文
     Class "Augment" 
     BaseType "Greater "
-    SetBorderColor 180 96 0 160 #蜕变色
-    SetFontSize 39 #蜕变色
+    SetTextColor 0 0 0 #污秽改造色
+    SetBackgroundColor 127 235 48 #污秽改造色
+    SetBorderColor 128 0 0 #污秽改造色
+    SetFontSize 41 #污秽改造色
     DisableDropSound True
 
 
@@ -8538,6 +8540,17 @@ Show # 鉴黄装备 - 武器类 - 匕首（T2+，82+物等，高级底子）
     SetFontSize 43 #价值黄装色
     DisableDropSound True
 
+Show # 鉴黄装备 - 武器类 - 全部武器（T5，82+物等，不限底子）
+    Class "Bows" "Staves" "Two Hand" "Quarterstaves" "Crossbows" "Traps" "Fishing Rods" "Claws" "One Hand" "Daggers" "Wands" "Flails" "Spears" "Sceptres" "Talismans"
+    UnidentifiedItemTier >= 5
+    ItemLevel >= 82
+    Rarity = Rare
+    SetTextColor 255 215 0 #搬砖混沌（单手色）
+    SetBackgroundColor 127 127 127 225 #搬砖混沌（单手色）
+    SetBorderColor 127 127 127 225 #搬砖混沌（单手色）
+    SetFontSize 38#搬砖混沌（单手色）
+    DisableDropSound True
+
 Show # 鉴黄装备 - 武器类 - 全部武器
     Class "Bows" "Staves" "Two Hand" "Quarterstaves" "Crossbows" "Traps" "Fishing Rods" "Claws" "One Hand" "Daggers" "Wands" "Flails" "Spears" "Sceptres" "Talismans"
     UnidentifiedItemTier >= 3
@@ -8722,6 +8735,17 @@ Show # 鉴黄装备 - 防具类 - 手闪避>110 敏捷底子黄装
     DisableDropSound True
 
 
+Show # 鉴黄装备 - 防具类 - 头手脚（T5，82+物等，不限底子）
+    Class "Gloves" "Boots" "Helmets"
+    UnidentifiedItemTier >= 5
+    ItemLevel >= 82
+    Rarity = Rare
+    SetTextColor 255 255 119 200 #搬砖混沌（头手脚色）
+    SetBackgroundColor 73 118 83 190 #搬砖混沌（头手脚色）
+    SetBorderColor 255 255 255 0 #搬砖混沌（头手脚色） 
+    SetFontSize 40 #搬砖混沌（头手脚色）
+    DisableDropSound True
+
 Show # 鉴黄装备 - 防具类 - 头手脚
     Class "Gloves" "Boots" "Helmets"
     UnidentifiedItemTier >= 3
@@ -8731,6 +8755,17 @@ Show # 鉴黄装备 - 防具类 - 头手脚
     SetBackgroundColor 73 118 83 190 #搬砖混沌（头手脚色）
     SetBorderColor 255 255 255 0 #搬砖混沌（头手脚色） 
     SetFontSize 40 #搬砖混沌（头手脚色）
+    DisableDropSound True
+
+Show # 鉴黄装备 - 防具类 - 衣服（T5，82+物等，不限底子）
+    Class "Body Armours"
+    UnidentifiedItemTier >= 5
+    ItemLevel >= 82
+    Rarity = Rare
+    SetTextColor 255 235 0 240#搬砖混沌（衣服色）
+    SetBackgroundColor 54 100 146 160 #搬砖混沌（衣服色）
+    SetBorderColor 255 255 255 0 #搬砖混沌（衣服色）
+    SetFontSize 40 #搬砖混沌（衣服色）
     DisableDropSound True
 
 Show # 鉴黄装备 - 防具类 - 衣服
@@ -8748,6 +8783,17 @@ Show # 鉴黄装备 - 防具类 - 衣服
 
 # 12.2 鉴黄装备 - 副手类
 
+Show # 鉴黄装备 - 副手类 - 法器（T5，82+物等，不限底子）
+    Class "Foci"
+    UnidentifiedItemTier >= 5
+    ItemLevel >= 82
+    Rarity = Rare
+    SetTextColor 255 255 119 200 #搬砖混沌（头手脚色）
+    SetBackgroundColor 73 118 83 190 #搬砖混沌（头手脚色）
+    SetBorderColor 255 255 255 0 #搬砖混沌（头手脚色） 
+    SetFontSize 40 #搬砖混沌（头手脚色）
+    DisableDropSound True
+
 Show # 鉴黄装备 - 副手类 - 法器
     Class "Foci"
     Rarity = Rare
@@ -8759,10 +8805,32 @@ Show # 鉴黄装备 - 副手类 - 法器
     SetFontSize 40 #搬砖混沌（头手脚色）
     DisableDropSound True
 
+Show # 鉴黄装备 - 副手类 - 盾牌（T5，82+物等，不限底子）
+    Class "Shields" "Targes"
+    UnidentifiedItemTier >= 5
+    ItemLevel >= 82
+    Rarity = Rare
+    SetTextColor 255 255 119 200 #搬砖混沌（头手脚色）
+    SetBackgroundColor 73 118 83 190 #搬砖混沌（头手脚色）
+    SetBorderColor 255 255 255 0 #搬砖混沌（头手脚色） 
+    SetFontSize 40 #搬砖混沌（头手脚色）
+    DisableDropSound True
+
 Show # 鉴黄装备 - 副手类 - 盾牌
     Class "Shields" "Targes"
     UnidentifiedItemTier >= 5
     DropLevel >= 78
+    Rarity = Rare
+    SetTextColor 255 255 119 200 #搬砖混沌（头手脚色）
+    SetBackgroundColor 73 118 83 190 #搬砖混沌（头手脚色）
+    SetBorderColor 255 255 255 0 #搬砖混沌（头手脚色） 
+    SetFontSize 40 #搬砖混沌（头手脚色）
+    DisableDropSound True
+
+Show # 鉴黄装备 - 副手类 - 小圆盾（T5，82+物等，不限底子）
+    Class "Bucklers"
+    UnidentifiedItemTier >= 5
+    ItemLevel >= 82
     Rarity = Rare
     SetTextColor 255 255 119 200 #搬砖混沌（头手脚色）
     SetBackgroundColor 73 118 83 190 #搬砖混沌（头手脚色）
