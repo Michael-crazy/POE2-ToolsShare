@@ -1663,7 +1663,7 @@ Show # 国服市集分档 - Greater Robust Rune（0.076D/件）
     SetFontSize 45
     DisableDropSound True
 
-Hide # 特殊通货 - 符文 - 高阶符文
+Show # 特殊通货 - 符文 - 高阶符文
     Class "Augment" 
     BaseType "Greater "
     SetTextColor 0 0 0 #污秽改造色
@@ -8533,6 +8533,18 @@ Show # 鉴黄装备 - 武器类 - 自定义武器类型（法杖，权杖，长�
 # [1.0 已移除]     SetBorderColor 0 0 0 #价值黄装色
 # [1.0 已移除]     SetFontSize 43 #价值黄装色
 # [1.0 已移除]     DisableDropSound True
+
+Show # 鉴黄装备 - 武器类 - 匕首（T2+，82+物等，高级底子）
+    Class "Daggers"
+    UnidentifiedItemTier >= 2
+    DropLevel >= 70
+    ItemLevel >= 82
+    Rarity = Rare
+    SetTextColor 0 0 0 #价值黄装色
+    SetBackgroundColor 255 255 119 #价值黄装色
+    SetBorderColor 0 0 0 #价值黄装色
+    SetFontSize 43 #价值黄装色
+    DisableDropSound True
 
 Show # 鉴黄装备 - 武器类 - 全部武器
     Class "Bows" "Staves" "Two Hand" "Quarterstaves" "Crossbows" "Traps" "Fishing Rods" "Claws" "One Hand" "Daggers" "Wands" "Flails" "Spears" "Sceptres" "Talismans"
