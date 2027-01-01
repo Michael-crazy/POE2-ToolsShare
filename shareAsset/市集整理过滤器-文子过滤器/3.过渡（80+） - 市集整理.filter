@@ -1,7 +1,7 @@
 # Poe2文子过滤V0.5
 # 更新时间：2026.5.29
 # 1.0 适配（2026.12.11）：按官方公告 pathofexile2.com/news/1420 处理改名、移除、盾牌类别拆分和新增物品
-# 国服市集分档（2026.12.24）：poecurrency.top 国服 1.0 赛季价格，1 神圣石 = 554 崇高石
+# 国服市集分档（2027.01.01）：poecurrency.top 国服 1.0 赛季价格，1 神圣石 = 901 崇高石
 
 # 1 通货
 
@@ -43,17 +43,14 @@ Show #  通货 - 超级通货 - 神圣石
     MinimapIcon 0 Red Circle
     PlayEffect Red
 
-Show # 国服市集分档 - Perfect Jeweller's Orb（0.272D/件）
+Show # 国服市集分档 - Perfect Jeweller's Orb（0.233D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Jeweller's Orb"
-    SetTextColor 0 0 255
+    SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
 
 Show # 通货 - 超级通货 - 完美工匠石
     Class "Stackable Currency"
@@ -67,17 +64,17 @@ Show # 通货 - 超级通货 - 完美工匠石
     MinimapIcon 0 Red Circle
     PlayEffect Red
 
-Show # 国服市集分档 - Perfect Chaos Orb（4.64D/件）
+Show # 国服市集分档 - Perfect Chaos Orb（6.28D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Chaos Orb"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
     SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
 
 Show # 通货 - 超级通货 - 完美混沌石
     Class "Stackable Currency"
@@ -91,7 +88,7 @@ Show # 通货 - 超级通货 - 完美混沌石
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Perfect Exalted Orb（3.67D/件）
+Show # 国服市集分档 - Perfect Exalted Orb（3.04D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Exalted Orb"
     SetTextColor 255 0 0
@@ -118,7 +115,7 @@ Show # 通货 - 超级通货 - 完美崇高石
 
 # 1.2 通货 - 高级通货
 
-Show # 国服市集分档 - Fracturing Orb（1.93D/件）
+Show # 国服市集分档 - Fracturing Orb（3.29D/件）
     Class "Stackable Currency"
     BaseType == "Fracturing Orb"
     SetTextColor 255 0 0
@@ -142,7 +139,7 @@ Show #  通货 - 高级通货 - 破碎石
     MinimapIcon 0 Red Cross
     PlayEffect Red
 
-Show # 国服市集分档 - Orb of Annulment（0.713D/件）
+Show # 国服市集分档 - Orb of Annulment（0.822D/件）
     Class "Stackable Currency"
     BaseType == "Orb of Annulment"
     SetTextColor 0 0 255
@@ -166,7 +163,7 @@ Show # 通货 - 高级通货 - 无效石
     MinimapIcon 0 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Greater Jeweller's Orb（0.00269D/件）
+Show # 国服市集分档 - Greater Jeweller's Orb（0.00228D/件）
     Class "Stackable Currency"
     BaseType == "Greater Jeweller's Orb"
     SetTextColor 0 0 0
@@ -201,7 +198,7 @@ Show # 通货 - 高级通货 - 白化羽毛
 
 # 1.3 通货 - 价值通货
 
-Show # 国服市集分档 - Greater Exalted Orb（0.0326D/件）
+Show # 国服市集分档 - Greater Exalted Orb（0.0182D/件）
     Class "Stackable Currency"
     BaseType == "Greater Exalted Orb"
     SetTextColor 0 0 0
@@ -222,7 +219,7 @@ Show # 通货 - 价值通货 - 高级崇高石
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Exalted Orb（0.00181D/件）
+Show # 国服市集分档 - Exalted Orb（0.00111D/件）
     Class "Stackable Currency"
     BaseType == "Exalted Orb"
     SetTextColor 0 0 0
@@ -243,7 +240,7 @@ Show # 通货 - 价值通货 - 崇高石
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Orb of Chance（0.0772D/件）
+Show # 国服市集分档 - Orb of Chance（0.0815D/件）
     Class "Stackable Currency"
     BaseType == "Orb of Chance"
     SetTextColor 255 128 0
@@ -264,7 +261,7 @@ Show # 通货 - 价值通货 - 机会石
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Greater Chaos Orb（0.13D/件）
+Show # 国服市集分档 - Greater Chaos Orb（0.208D/件）
     Class "Stackable Currency"
     BaseType == "Greater Chaos Orb"
     SetTextColor 255 128 0
@@ -285,7 +282,7 @@ Show # 通货 - 价值通货 -  高级混沌石
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Chaos Orb（0.0567D/件）
+Show # 国服市集分档 - Chaos Orb（0.0888D/件）
     Class "Stackable Currency"
     BaseType == "Chaos Orb"
     SetTextColor 255 128 0
@@ -306,7 +303,7 @@ Show # 通货 - 价值通货 -  混沌石
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Vaal Orb（0.034D/件）
+Show # 国服市集分档 - Vaal Orb（0.0306D/件）
     Class "Stackable Currency"
     BaseType == "Vaal Orb"
     SetTextColor 0 0 0
@@ -363,7 +360,7 @@ Show # 通货 - 价值通货 - 待雕刻的宝石
 
 # 1.4  通货 - 普通通货
 
-Show # 国服市集分档 - Perfect Regal Orb（0.134D/件）
+Show # 国服市集分档 - Perfect Regal Orb（0.104D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Regal Orb"
     SetTextColor 255 128 0
@@ -395,7 +392,7 @@ Show # 通货 - 普通通货 -  高级富豪石
     MinimapIcon 1 Yellow Circle
     PlayEffect Yellow
 
-Show # 国服市集分档 - Regal Orb（0.000452D/件）
+Show # 国服市集分档 - Regal Orb（0.00104D/件）
     Class "Stackable Currency"
     BaseType == "Regal Orb"
     SetTextColor 0 0 0
@@ -416,7 +413,7 @@ Show # 通货 - 普通通货 -  富豪石
     MinimapIcon 1 Yellow Circle
     PlayEffect Yellow
 
-Show # 国服市集分档 - Orb of Alchemy（0.00238D/件）
+Show # 国服市集分档 - Orb of Alchemy（0.00175D/件）
     Class "Stackable Currency"
     BaseType == "Orb of Alchemy"
     SetTextColor 0 0 0
@@ -436,7 +433,7 @@ Show # 通货 - 普通通货 -  点金
     CustomAlertSound "文子过滤音效\点金石.mp3"
     MinimapIcon 1 Yellow Circle
 
-Show # 国服市集分档 - Armourer's Scrap（0.00513D/件）
+Show # 国服市集分档 - Armourer's Scrap（0.00308D/件）
     Class "Stackable Currency"
     BaseType == "Armourer's Scrap"
     SetTextColor 0 0 0
@@ -454,7 +451,7 @@ Show # 通货 - 低价通货 - 护甲片
     SetFontSize 41 #污秽改造色
     DisableDropSound True
 
-Show # 国服市集分档 - Artificer's Orb（0.00165D/件）
+Show # 国服市集分档 - Artificer's Orb（8.33e-06D/件）
     Class "Stackable Currency"
     BaseType == "Artificer's Orb"
     SetTextColor 0 0 0
@@ -481,7 +478,7 @@ Show # 通货 - 普通通货 - 玻璃弹珠
     SetFontSize 41 #改造色
     DisableDropSound True
 
-Show # 国服市集分档 - Arcanist's Etcher（0.00299D/件）
+Show # 国服市集分档 - Arcanist's Etcher（0.00194D/件）
     Class "Stackable Currency"
     BaseType == "Arcanist's Etcher"
     SetTextColor 0 0 0
@@ -511,7 +508,7 @@ Hide # 通货 - 低价通货 - 低价工匠石
     SetFontSize 41 #改造色
     DisableDropSound True
 
-Show # 国服市集分档 - Perfect Orb of Transmutation（0.0559D/件）
+Show # 国服市集分档 - Perfect Orb of Transmutation（0.0695D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Orb of Transmutation"
     SetTextColor 255 128 0
@@ -546,7 +543,7 @@ Show # 通货 - 低价通货 - 蜕变石
     SetFontSize 38 #改造色
     DisableDropSound True
 
-Show # 国服市集分档 - Perfect Orb of Augmentation（0.118D/件）
+Show # 国服市集分档 - Perfect Orb of Augmentation（0.156D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Orb of Augmentation"
     SetTextColor 255 128 0
@@ -563,7 +560,7 @@ Show # 通货 - 低价通货 - 完美增幅石
     SetFontSize 45 #混沌色
     DisableDropSound True
 
-Show # 国服市集分档 - Greater Orb of Augmentation（0.000131D/件）
+Show # 国服市集分档 - Greater Orb of Augmentation（0.00018D/件）
     Class "Stackable Currency"
     BaseType == "Greater Orb of Augmentation"
     SetTextColor 0 0 0
@@ -581,7 +578,7 @@ Show # 通货 - 低价通货 - 高级增幅石
     SetFontSize 41 #改造色
     DisableDropSound True
 
-Show # 国服市集分档 - Orb of Augmentation（0.000175D/件）
+Show # 国服市集分档 - Orb of Augmentation（0.000188D/件）
     Class "Stackable Currency"
     BaseType == "Orb of Augmentation"
     SetTextColor 0 0 0
@@ -599,7 +596,7 @@ Show # 通货 - 低价通货 - 增幅石
     SetFontSize 38 #改造色
     DisableDropSound True
 
-Show # 国服市集分档 - Blacksmith's Whetstone（0.00165D/件）
+Show # 国服市集分档 - Blacksmith's Whetstone（0.000992D/件）
     Class "Stackable Currency"
     BaseType == "Blacksmith's Whetstone"
     SetTextColor 0 0 0
@@ -683,7 +680,7 @@ Hide # 通货 - 通货碎片类 - 改造碎片 ，蜕变碎片
 
 # 2.1 特殊通货 - 精华
 
-Show # 国服市集分档 - Essence of Hysteria（0.407D/件）
+Show # 国服市集分档 - Essence of Hysteria（0.793D/件）
     Class "Stackable Currency"
     BaseType == "Essence of Hysteria"
     SetTextColor 0 0 255
@@ -707,16 +704,19 @@ Show # 特殊通货 - 精华 - 超价精华
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Essence of the Breach（0.145D/件）
+Show # 国服市集分档 - Essence of the Breach（0.271D/件）
     Class "Stackable Currency"
     BaseType == "Essence of the Breach"
-    SetTextColor 255 128 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Perfect Essence of the Infinite（0.0179D/件）
+Show # 国服市集分档 - Perfect Essence of the Infinite（0.0154D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Essence of the Infinite"
     SetTextColor 0 0 0
@@ -725,7 +725,7 @@ Show # 国服市集分档 - Perfect Essence of the Infinite（0.0179D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Essence of Delirium（0.033D/件）
+Show # 国服市集分档 - Essence of Delirium（0.0245D/件）
     Class "Stackable Currency"
     BaseType == "Essence of Delirium"
     SetTextColor 0 0 0
@@ -734,7 +734,7 @@ Show # 国服市集分档 - Essence of Delirium（0.033D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Essence of Insulation（0.000361D/件）
+Show # 国服市集分档 - Essence of Insulation（0.000381D/件）
     Class "Stackable Currency"
     BaseType == "Essence of Insulation"
     SetTextColor 0 0 0
@@ -743,7 +743,7 @@ Show # 国服市集分档 - Essence of Insulation（0.000361D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Essence of Horror（1.05D/件）
+Show # 国服市集分档 - Essence of Horror（2.34D/件）
     Class "Stackable Currency"
     BaseType == "Essence of Horror"
     SetTextColor 255 0 0
@@ -754,42 +754,6 @@ Show # 国服市集分档 - Essence of Horror（1.05D/件）
     CustomAlertSound "文子过滤音效\财源滚滚.mp3"
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
-
-Show # 国服市集分档 - Essence of Abrasion（0.0754D/件）
-    Class "Stackable Currency"
-    BaseType == "Essence of Abrasion"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Perfect Essence of Battle（0.07D/件）
-    Class "Stackable Currency"
-    BaseType == "Perfect Essence of Battle"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Greater Essence of Opulence（0.0573D/件）
-    Class "Stackable Currency"
-    BaseType == "Greater Essence of Opulence"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Essence of Opulence（0.0519D/件）
-    Class "Stackable Currency"
-    BaseType == "Essence of Opulence"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
 
 Show # 特殊通货 - 精华 - 高价精华
     Class "Stackable Currency"
@@ -803,7 +767,7 @@ Show # 特殊通货 - 精华 - 高价精华
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Perfect Essence of Sorcery（0.00307D/件）
+Show # 国服市集分档 - Perfect Essence of Sorcery（2.22e-05D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Essence of Sorcery"
     SetTextColor 0 0 0
@@ -812,9 +776,9 @@ Show # 国服市集分档 - Perfect Essence of Sorcery（0.00307D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Essence of Seeking（0.0608D/件）
+Show # 国服市集分档 - Essence of the Abyss（0.0546D/件）
     Class "Stackable Currency"
-    BaseType == "Essence of Seeking"
+    BaseType == "Essence of the Abyss"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -833,23 +797,26 @@ Show # 特殊通货 - 精华 - 有价精华
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国际服市集分档 - Perfect Essence of Abrasion（0.128D/件）
+Show # 国服市集分档 - Perfect Essence of Abrasion（0.0182D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Essence of Abrasion"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetTextColor 0 0 0
+    SetBackgroundColor 255 165 0
+    SetBorderColor 0 0 0
+    SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Essence of Insanity（0.101D/件）
+Show # 国服市集分档 - Essence of Insanity（0.788D/件）
     Class "Stackable Currency"
     BaseType == "Essence of Insanity"
-    SetTextColor 255 128 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
 Show # 特殊通货 - 精华 - 可捡精华
     Class "Stackable Currency"
@@ -896,6 +863,15 @@ Show # 特殊通货 - 精华 - 低级精华
     MinimapIcon 1 Blue Circle
     PlayEffect Blue
 
+Show # 国服市集分档 - Essence of the Sanguar（0.219D/件）
+    Class "Stackable Currency"
+    BaseType == "Essence of the Sanguar"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
 Show # 特殊通货 - 精华 - 中级精华
     Class "Stackable Currency"
     BaseType "Essence of"
@@ -910,19 +886,19 @@ Show # 特殊通货 - 精华 - 中级精华
 
 # 2.2 特殊通货 - 符文
 
-Show # 国服市集分档 - Kurgal's Gaze（1D/件）
+Show # 国服市集分档 - Kurgal's Gaze（0.5D/件）
     Class "Augment"
     BaseType == "Kurgal's Gaze"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Aldur's Legacy（99.1D/件）
+Show # 国服市集分档 - Aldur's Legacy（149D/件）
     Class "Augment"
     BaseType == "Aldur's Legacy"
     SetTextColor 255 255 255
@@ -934,7 +910,7 @@ Show # 国服市集分档 - Aldur's Legacy（99.1D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Raven-Touched Shard（109D/件）
+Show # 国服市集分档 - Raven-Touched Shard（130D/件）
     Class "Augment"
     BaseType == "Raven-Touched Shard"
     SetTextColor 255 255 255
@@ -946,7 +922,7 @@ Show # 国服市集分档 - Raven-Touched Shard（109D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Jiquani's Thesis（21.1D/件）
+Show # 国服市集分档 - Jiquani's Thesis（50.5D/件）
     Class "Augment"
     BaseType == "Jiquani's Thesis"
     SetTextColor 255 255 255
@@ -958,7 +934,7 @@ Show # 国服市集分档 - Jiquani's Thesis（21.1D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Carved Majesty（11.8D/件）
+Show # 国服市集分档 - Carved Majesty（37.9D/件）
     Class "Augment"
     BaseType == "Carved Majesty"
     SetTextColor 255 255 255
@@ -982,7 +958,7 @@ Show # 特殊通货 - 符文 - 天价符文
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Astrid's Creativity（0.968D/件）
+Show # 国服市集分档 - Astrid's Creativity（0.969D/件）
     Class "Augment"
     BaseType == "Astrid's Creativity"
     SetTextColor 0 0 255
@@ -994,19 +970,19 @@ Show # 国服市集分档 - Astrid's Creativity（0.968D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Cadigan's Epiphany（0.77D/件）
+Show # 国服市集分档 - Cadigan's Epiphany（1D/件）
     Class "Augment"
     BaseType == "Cadigan's Epiphany"
-    SetTextColor 0 0 255
+    SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 0 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
 
-Show # 国服市集分档 - Perfect Inspiration Rune（0.00624D/件）
+Show # 国服市集分档 - Perfect Inspiration Rune（0.049D/件）
     Class "Augment"
     BaseType == "Perfect Inspiration Rune"
     SetTextColor 0 0 0
@@ -1015,16 +991,16 @@ Show # 国服市集分档 - Perfect Inspiration Rune（0.00624D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Perfect Rebirth Rune（0.00181D/件）
+Show # 国服市集分档 - Perfect Rebirth Rune（0.102D/件）
     Class "Augment"
     BaseType == "Perfect Rebirth Rune"
-    SetTextColor 0 0 0
-    SetBackgroundColor 255 165 0
-    SetBorderColor 0 0 0
-    SetFontSize 40
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Perfect Resolve Rune（1.45D/件）
+Show # 国服市集分档 - Perfect Resolve Rune（1.39D/件）
     Class "Augment"
     BaseType == "Perfect Resolve Rune"
     SetTextColor 255 0 0
@@ -1036,7 +1012,7 @@ Show # 国服市集分档 - Perfect Resolve Rune（1.45D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Perfect Robust Rune（1.48D/件）
+Show # 国服市集分档 - Perfect Robust Rune（1.43D/件）
     Class "Augment"
     BaseType == "Perfect Robust Rune"
     SetTextColor 255 0 0
@@ -1048,7 +1024,7 @@ Show # 国服市集分档 - Perfect Robust Rune（1.48D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Perfect Iron Rune（1.39D/件）
+Show # 国服市集分档 - Perfect Iron Rune（1.3D/件）
     Class "Augment"
     BaseType == "Perfect Iron Rune"
     SetTextColor 255 0 0
@@ -1060,7 +1036,7 @@ Show # 国服市集分档 - Perfect Iron Rune（1.39D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Perfect Charging Rune（3.75D/件）
+Show # 国服市集分档 - Perfect Charging Rune（1.9D/件）
     Class "Augment"
     BaseType == "Perfect Charging Rune"
     SetTextColor 255 0 0
@@ -1072,19 +1048,7 @@ Show # 国服市集分档 - Perfect Charging Rune（3.75D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Greater Rune of Leadership（2.65D/件）
-    Class "Augment"
-    BaseType == "Greater Rune of Leadership"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
-
-Show # 国服市集分档 - Perfect Ward Rune（1.78D/件）
+Show # 国服市集分档 - Perfect Ward Rune（1.64D/件）
     Class "Augment"
     BaseType == "Perfect Ward Rune"
     SetTextColor 255 0 0
@@ -1096,9 +1060,9 @@ Show # 国服市集分档 - Perfect Ward Rune（1.78D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Perfect Mind Rune（1.59D/件）
+Show # 国服市集分档 - Greater Rune of Leadership（1.46D/件）
     Class "Augment"
-    BaseType == "Perfect Mind Rune"
+    BaseType == "Greater Rune of Leadership"
     SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 0 0
@@ -1108,55 +1072,7 @@ Show # 国服市集分档 - Perfect Mind Rune（1.59D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Perfect Storm Rune（1.52D/件）
-    Class "Augment"
-    BaseType == "Perfect Storm Rune"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
-
-Show # 国服市集分档 - Perfect Glacial Rune（1.49D/件）
-    Class "Augment"
-    BaseType == "Perfect Glacial Rune"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
-
-Show # 国服市集分档 - Perfect Desert Rune（1.46D/件）
-    Class "Augment"
-    BaseType == "Perfect Desert Rune"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
-
-Show # 国服市集分档 - Perfect Adept Rune（1.43D/件）
-    Class "Augment"
-    BaseType == "Perfect Adept Rune"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
-
-Show # 国服市集分档 - Perfect Body Rune（1.41D/件）
+Show # 国服市集分档 - Perfect Body Rune（1.42D/件）
     Class "Augment"
     BaseType == "Perfect Body Rune"
     SetTextColor 255 0 0
@@ -1168,7 +1084,67 @@ Show # 国服市集分档 - Perfect Body Rune（1.41D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Serle's Triumph（0.5D/件）
+Show # 国服市集分档 - Perfect Mind Rune（1.38D/件）
+    Class "Augment"
+    BaseType == "Perfect Mind Rune"
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
+
+Show # 国服市集分档 - Perfect Glacial Rune（1.37D/件）
+    Class "Augment"
+    BaseType == "Perfect Glacial Rune"
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
+
+Show # 国服市集分档 - Perfect Storm Rune（1.35D/件）
+    Class "Augment"
+    BaseType == "Perfect Storm Rune"
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
+
+Show # 国服市集分档 - Perfect Desert Rune（1.35D/件）
+    Class "Augment"
+    BaseType == "Perfect Desert Rune"
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
+
+Show # 国服市集分档 - Perfect Adept Rune（1.25D/件）
+    Class "Augment"
+    BaseType == "Perfect Adept Rune"
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
+
+Show # 国服市集分档 - Serle's Triumph（0.94D/件）
     Class "Augment"
     BaseType == "Serle's Triumph"
     SetTextColor 0 0 255
@@ -1192,7 +1168,7 @@ Show # 特殊通货 - 符文 - 超价符文
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Kolr's Hunt（0.307D/件）
+Show # 国服市集分档 - Kolr's Hunt（0.331D/件）
     Class "Augment"
     BaseType == "Kolr's Hunt"
     SetTextColor 0 0 255
@@ -1204,7 +1180,7 @@ Show # 国服市集分档 - Kolr's Hunt（0.307D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Masterwork Rune（0.332D/件）
+Show # 国服市集分档 - Masterwork Rune（0.288D/件）
     Class "Augment"
     BaseType == "Masterwork Rune"
     SetTextColor 0 0 255
@@ -1216,7 +1192,7 @@ Show # 国服市集分档 - Masterwork Rune（0.332D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Tecrod's Gaze（29.8D/件）
+Show # 国服市集分档 - Tecrod's Gaze（42.2D/件）
     Class "Augment"
     BaseType == "Tecrod's Gaze"
     SetTextColor 255 255 255
@@ -1228,7 +1204,7 @@ Show # 国服市集分档 - Tecrod's Gaze（29.8D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Ulaman's Gaze（1.21D/件）
+Show # 国服市集分档 - Ulaman's Gaze（1D/件）
     Class "Augment"
     BaseType == "Ulaman's Gaze"
     SetTextColor 255 0 0
@@ -1240,7 +1216,7 @@ Show # 国服市集分档 - Ulaman's Gaze（1.21D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Greater Rune of Alacrity（1.05D/件）
+Show # 国服市集分档 - Greater Rune of Alacrity（4.03D/件）
     Class "Augment"
     BaseType == "Greater Rune of Alacrity"
     SetTextColor 255 0 0
@@ -1252,7 +1228,7 @@ Show # 国服市集分档 - Greater Rune of Alacrity（1.05D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Uhtred's Sidereus（0.274D/件）
+Show # 国服市集分档 - Uhtred's Sidereus（0.434D/件）
     Class "Augment"
     BaseType == "Uhtred's Sidereus"
     SetTextColor 0 0 255
@@ -1264,9 +1240,18 @@ Show # 国服市集分档 - Uhtred's Sidereus（0.274D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Medved's Tending（0.209D/件）
+Show # 国服市集分档 - Medved's Tending（0.106D/件）
     Class "Augment"
     BaseType == "Medved's Tending"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Hedgewitch Assandra's Rune of Wisdom（0.0635D/件）
+    Class "Augment"
+    BaseType == "Hedgewitch Assandra's Rune of Wisdom"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -1285,9 +1270,21 @@ Show # 特殊通货 - 符文 - 高价符文
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Amanamu's Gaze（0.989D/件）
+Show # 国服市集分档 - Amanamu's Gaze（3.65D/件）
     Class "Augment"
     BaseType == "Amanamu's Gaze"
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
+
+Show # 国服市集分档 - Charging Rune（0.388D/件）
+    Class "Augment"
+    BaseType == "Charging Rune"
     SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
     SetBorderColor 0 0 255
@@ -1297,7 +1294,7 @@ Show # 国服市集分档 - Amanamu's Gaze（0.989D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Katla's Gloom（0.224D/件）
+Show # 国服市集分档 - Katla's Gloom（0.172D/件）
     Class "Augment"
     BaseType == "Katla's Gloom"
     SetTextColor 255 128 0
@@ -1306,34 +1303,7 @@ Show # 国服市集分档 - Katla's Gloom（0.224D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Charging Rune（0.0985D/件）
-    Class "Augment"
-    BaseType == "Charging Rune"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Farrul's Rune of the Chase（0.0851D/件）
-    Class "Augment"
-    BaseType == "Farrul's Rune of the Chase"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Saqawal's Rune of the Sky（0.0744D/件）
-    Class "Augment"
-    BaseType == "Saqawal's Rune of the Sky"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Rune of Renown（0.0708D/件）
+Show # 国服市集分档 - Rune of Renown（0.142D/件）
     Class "Augment"
     BaseType == "Rune of Renown"
     SetTextColor 255 128 0
@@ -1342,9 +1312,18 @@ Show # 国服市集分档 - Rune of Renown（0.0708D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Rune of Foundations（0.0626D/件）
+Show # 国服市集分档 - Saqawal's Rune of the Sky（0.0805D/件）
     Class "Augment"
-    BaseType == "Rune of Foundations"
+    BaseType == "Saqawal's Rune of the Sky"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Farrul's Rune of the Chase（0.0514D/件）
+    Class "Augment"
+    BaseType == "Farrul's Rune of the Chase"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -1361,24 +1340,6 @@ Show # 特殊通货 - 符文 - 价值符文
     DisableDropSound True
     MinimapIcon 1 Yellow Star
     PlayEffect Yellow
-
-Show # 国服市集分档 - Greater Rune of Nobility（0.065D/件）
-    Class "Augment"
-    BaseType == "Greater Rune of Nobility"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Craiceann's Rune of Warding（0.0637D/件）
-    Class "Augment"
-    BaseType == "Craiceann's Rune of Warding"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
 
 Show # 特殊通货 - 符文 - 可捡符文
     Class "Augment"
@@ -1435,7 +1396,19 @@ Show # 特殊通货 - 符文 - 远古符文
     MinimapIcon 1 Yellow Star
     PlayEffect Yellow
 
-Show # 国服市集分档 - Idol of Sirrius（5D/件）
+Show # 国服市集分档 - Idol of Maxarius（2.48D/件）
+    Class "Augment"
+    BaseType == "Idol of Maxarius"
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
+
+Show # 国服市集分档 - Idol of Sirrius（1.56D/件）
     Class "Augment"
     BaseType == "Idol of Sirrius"
     SetTextColor 255 0 0
@@ -1447,19 +1420,7 @@ Show # 国服市集分档 - Idol of Sirrius（5D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Idol of Eramir（0.917D/件）
-    Class "Augment"
-    BaseType == "Idol of Eramir"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Idol of Ralakesh（0.772D/件）
+Show # 国服市集分档 - Idol of Ralakesh（0.849D/件）
     Class "Augment"
     BaseType == "Idol of Ralakesh"
     SetTextColor 0 0 255
@@ -1471,84 +1432,75 @@ Show # 国服市集分档 - Idol of Ralakesh（0.772D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Idol of Egrin（0.512D/件）
-    Class "Augment"
-    BaseType == "Idol of Egrin"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Idol of Eeshta（0.416D/件）
-    Class "Augment"
-    BaseType == "Idol of Eeshta"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Idol of Maxarius（0.372D/件）
-    Class "Augment"
-    BaseType == "Idol of Maxarius"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Idol of Alira（0.355D/件）
-    Class "Augment"
-    BaseType == "Idol of Alira"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Idol of the Sycophant（0.135D/件）
-    Class "Augment"
-    BaseType == "Idol of the Sycophant"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Idol of Thruldana（0.0833D/件）
-    Class "Augment"
-    BaseType == "Idol of Thruldana"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Idol of Greust（0.0637D/件）
+Show # 国服市集分档 - Idol of Greust（0.448D/件）
     Class "Augment"
     BaseType == "Idol of Greust"
+    SetTextColor 0 0 255
+    SetBackgroundColor 255 255 255
+    SetBorderColor 0 0 255
+    SetFontSize 50
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
+
+Show # 国服市集分档 - Idol of Eeshta（0.218D/件）
+    Class "Augment"
+    BaseType == "Idol of Eeshta"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Idol of the Martyr（0.0546D/件）
+Show # 国服市集分档 - Idol of Egrin（0.217D/件）
+    Class "Augment"
+    BaseType == "Idol of Egrin"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Idol of Alira（0.187D/件）
+    Class "Augment"
+    BaseType == "Idol of Alira"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Idol of Oak（0.0879D/件）
+    Class "Augment"
+    BaseType == "Idol of Oak"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Idol of the Martyr（0.0761D/件）
     Class "Augment"
     BaseType == "Idol of the Martyr"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Idol of Grold（0.067D/件）
+    Class "Augment"
+    BaseType == "Idol of Grold"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Idol of Thruldana（0.062D/件）
+    Class "Augment"
+    BaseType == "Idol of Thruldana"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -1565,9 +1517,9 @@ Show # 特殊通货 - 符文 - 神像符文
     MinimapIcon 1 Yellow Star
     PlayEffect Yellow
 
-Show # 国服市集分档 - Emergent Vigour（6.67D/件）
+Show # 国服市集分档 - Emergent Protection（29.1D/件）
     Class "Augment"
-    BaseType == "Emergent Vigour"
+    BaseType == "Emergent Protection"
     SetTextColor 255 255 255
     SetBackgroundColor 255 40 0 220
     SetBorderColor 255 40 0 220
@@ -1577,7 +1529,7 @@ Show # 国服市集分档 - Emergent Vigour（6.67D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Emergent Possibility（3.92D/件）
+Show # 国服市集分档 - Emergent Possibility（2.18D/件）
     Class "Augment"
     BaseType == "Emergent Possibility"
     SetTextColor 255 0 0
@@ -1589,9 +1541,9 @@ Show # 国服市集分档 - Emergent Possibility（3.92D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Emergent Protection（3.04D/件）
+Show # 国服市集分档 - Emergent Vigour（2.14D/件）
     Class "Augment"
-    BaseType == "Emergent Protection"
+    BaseType == "Emergent Vigour"
     SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 0 0
@@ -1601,7 +1553,7 @@ Show # 国服市集分档 - Emergent Protection（3.04D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Emergent Instinct（0.848D/件）
+Show # 国服市集分档 - Emergent Instinct（0.329D/件）
     Class "Augment"
     BaseType == "Emergent Instinct"
     SetTextColor 0 0 255
@@ -1633,7 +1585,7 @@ Show # 特殊通货 - 符文 - 阿德尔符文
     MinimapIcon 1 Yellow Star
     PlayEffect Yellow
 
-Show # 国服市集分档 - Carved Cunning（4.83D/件）
+Show # 国服市集分档 - Carved Cunning（4.45D/件）
     Class "Augment"
     BaseType == "Carved Cunning"
     SetTextColor 255 0 0
@@ -1645,19 +1597,19 @@ Show # 国服市集分档 - Carved Cunning（4.83D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Carved Tenacity（1.09D/件）
+Show # 国服市集分档 - Carved Tenacity（0.553D/件）
     Class "Augment"
     BaseType == "Carved Tenacity"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Carved Mischief（0.843D/件）
+Show # 国服市集分档 - Carved Mischief（0.47D/件）
     Class "Augment"
     BaseType == "Carved Mischief"
     SetTextColor 0 0 255
@@ -1718,7 +1670,7 @@ Show # 特殊通货 - 符文 - 低阶符文
     SetFontSize 41 #污秽改造色
     DisableDropSound True
 
-Show # 国服市集分档 - Fenumus' Rune of Agony（0.0634D/件）
+Show # 国服市集分档 - Fenumus' Rune of Agony（0.0824D/件）
     Class "Augment"
     BaseType == "Fenumus' Rune of Agony"
     SetTextColor 255 128 0
@@ -1746,7 +1698,19 @@ Show # 特殊通货 - 符文 - 全部符文
 
 # 2.3 特殊通货 - 灵魂核心
 
-Show # 国服市集分档 - Guatelitzi's Thesis（38.1D/件）
+Show # 国服市集分档 - Quipolatl's Thesis（70D/件）
+    Class "Augment"
+    BaseType == "Quipolatl's Thesis"
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
+
+Show # 国服市集分档 - Guatelitzi's Thesis（35.8D/件）
     Class "Augment"
     BaseType == "Guatelitzi's Thesis"
     SetTextColor 255 255 255
@@ -1758,9 +1722,9 @@ Show # 国服市集分档 - Guatelitzi's Thesis（38.1D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Quipolatl's Thesis（3.88D/件）
+Show # 国服市集分档 - Soul Core of Azcapa（1D/件）
     Class "Augment"
-    BaseType == "Quipolatl's Thesis"
+    BaseType == "Soul Core of Azcapa"
     SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 0 0
@@ -1770,9 +1734,9 @@ Show # 国服市集分档 - Quipolatl's Thesis（3.88D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Soul Core of Azcapa（0.423D/件）
+Show # 国服市集分档 - Soul Core of Cholotl（0.333D/件）
     Class "Augment"
-    BaseType == "Soul Core of Azcapa"
+    BaseType == "Soul Core of Cholotl"
     SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
     SetBorderColor 0 0 255
@@ -1782,7 +1746,7 @@ Show # 国服市集分档 - Soul Core of Azcapa（0.423D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Soul Core of Quipolatl（0.312D/件）
+Show # 国服市集分档 - Soul Core of Quipolatl（0.301D/件）
     Class "Augment"
     BaseType == "Soul Core of Quipolatl"
     SetTextColor 0 0 255
@@ -1793,15 +1757,6 @@ Show # 国服市集分档 - Soul Core of Quipolatl（0.312D/件）
     CustomAlertSound "文子过滤音效\通货.mp3"
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
-
-Show # 国服市集分档 - Soul Core of Cholotl（0.208D/件）
-    Class "Augment"
-    BaseType == "Soul Core of Cholotl"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
 
 Show # 国服市集分档 - Opiloti's Soul Core of Assault（0.199D/件）
     Class "Augment"
@@ -1824,33 +1779,9 @@ Show # 特殊通货 - 灵魂核心 - 超价核心
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Xopec's Soul Core of Power（0.711D/件）
+Show # 国服市集分档 - Xopec's Soul Core of Power（1.72D/件）
     Class "Augment"
     BaseType == "Xopec's Soul Core of Power"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Soul Core of Jiquani（0.785D/件）
-    Class "Augment"
-    BaseType == "Soul Core of Jiquani"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Tzamoto's Soul Core of Ferocity（1.47D/件）
-    Class "Augment"
-    BaseType == "Tzamoto's Soul Core of Ferocity"
     SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 0 0
@@ -1860,7 +1791,31 @@ Show # 国服市集分档 - Tzamoto's Soul Core of Ferocity（1.47D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Soul Core of Topotante（0.0728D/件）
+Show # 国服市集分档 - Soul Core of Jiquani（1.58D/件）
+    Class "Augment"
+    BaseType == "Soul Core of Jiquani"
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
+
+Show # 国服市集分档 - Tzamoto's Soul Core of Ferocity（6.56D/件）
+    Class "Augment"
+    BaseType == "Tzamoto's Soul Core of Ferocity"
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
+
+Show # 国服市集分档 - Soul Core of Topotante（0.102D/件）
     Class "Augment"
     BaseType == "Soul Core of Topotante"
     SetTextColor 255 128 0
@@ -1869,31 +1824,19 @@ Show # 国服市集分档 - Soul Core of Topotante（0.0728D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Quipolatl's Soul Core of Flow（1.44D/件）
+Show # 国服市集分档 - Quipolatl's Soul Core of Flow（6.4D/件）
     Class "Augment"
     BaseType == "Quipolatl's Soul Core of Flow"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
     SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
 
-Show # 国服市集分档 - Soul Core of Citaqualotl（0.39D/件）
-    Class "Augment"
-    BaseType == "Soul Core of Citaqualotl"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Soul Core of Zantipi（0.337D/件）
+Show # 国服市集分档 - Soul Core of Zantipi（0.701D/件）
     Class "Augment"
     BaseType == "Soul Core of Zantipi"
     SetTextColor 0 0 255
@@ -1905,19 +1848,7 @@ Show # 国服市集分档 - Soul Core of Zantipi（0.337D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Soul Core of Tacati（0.329D/件）
-    Class "Augment"
-    BaseType == "Soul Core of Tacati"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Soul Core of Zalatl（0.314D/件）
+Show # 国服市集分档 - Soul Core of Zalatl（0.514D/件）
     Class "Augment"
     BaseType == "Soul Core of Zalatl"
     SetTextColor 0 0 255
@@ -1929,7 +1860,31 @@ Show # 国服市集分档 - Soul Core of Zalatl（0.314D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Soul Core of Opiloti（0.0724D/件）
+Show # 国服市集分档 - Soul Core of Citaqualotl（0.448D/件）
+    Class "Augment"
+    BaseType == "Soul Core of Citaqualotl"
+    SetTextColor 0 0 255
+    SetBackgroundColor 255 255 255
+    SetBorderColor 0 0 255
+    SetFontSize 50
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
+
+Show # 国服市集分档 - Soul Core of Tacati（0.4D/件）
+    Class "Augment"
+    BaseType == "Soul Core of Tacati"
+    SetTextColor 0 0 255
+    SetBackgroundColor 255 255 255
+    SetBorderColor 0 0 255
+    SetFontSize 50
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
+
+Show # 国服市集分档 - Soul Core of Opiloti（0.0785D/件）
     Class "Augment"
     BaseType == "Soul Core of Opiloti"
     SetTextColor 255 128 0
@@ -1950,9 +1905,9 @@ Show # 特殊通货 - 灵魂核心 - 高价核心
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Soul Core of Puhuarte（0.307D/件）
+Show # 国服市集分档 - Soul Core of Ticaba（0.344D/件）
     Class "Augment"
-    BaseType == "Soul Core of Puhuarte"
+    BaseType == "Soul Core of Ticaba"
     SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
     SetBorderColor 0 0 255
@@ -1962,16 +1917,16 @@ Show # 国服市集分档 - Soul Core of Puhuarte（0.307D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Soul Core of Ticaba（0.243D/件）
+Show # 国服市集分档 - Soul Core of Puhuarte（0.235D/件）
     Class "Augment"
-    BaseType == "Soul Core of Ticaba"
+    BaseType == "Soul Core of Puhuarte"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Soul Core of Atmohua（0.149D/件）
+Show # 国服市集分档 - Soul Core of Atmohua（0.181D/件）
     Class "Augment"
     BaseType == "Soul Core of Atmohua"
     SetTextColor 255 128 0
@@ -1980,16 +1935,16 @@ Show # 国服市集分档 - Soul Core of Atmohua（0.149D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Estazunti's Soul Core of Convalescence（0.119D/件）
+Show # 国服市集分档 - Soul Core of Xopec（0.133D/件）
     Class "Augment"
-    BaseType == "Estazunti's Soul Core of Convalescence"
+    BaseType == "Soul Core of Xopec"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Soul Core of Tzamoto（0.0805D/件）
+Show # 国服市集分档 - Soul Core of Tzamoto（0.116D/件）
     Class "Augment"
     BaseType == "Soul Core of Tzamoto"
     SetTextColor 255 128 0
@@ -1998,9 +1953,9 @@ Show # 国服市集分档 - Soul Core of Tzamoto（0.0805D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Soul Core of Xopec（0.0762D/件）
+Show # 国服市集分档 - Estazunti's Soul Core of Convalescence（0.108D/件）
     Class "Augment"
-    BaseType == "Soul Core of Xopec"
+    BaseType == "Estazunti's Soul Core of Convalescence"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -2019,7 +1974,7 @@ Show # 特殊通货 - 灵魂核心 - 有价核心
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Xipocado's Soul Core of Dominion（0.0529D/件）
+Show # 国服市集分档 - Xipocado's Soul Core of Dominion（0.051D/件）
     Class "Augment"
     BaseType == "Xipocado's Soul Core of Dominion"
     SetTextColor 255 128 0
@@ -2028,52 +1983,19 @@ Show # 国服市集分档 - Xipocado's Soul Core of Dominion（0.0529D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Guatelitzi's Soul Core of Endurance（0.203D/件）
+Show # 国服市集分档 - Guatelitzi's Soul Core of Endurance（0.385D/件）
     Class "Augment"
     BaseType == "Guatelitzi's Soul Core of Endurance"
-    SetTextColor 255 128 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Topotante's Soul Core of Dampening（0.11D/件）
-    Class "Augment"
-    BaseType == "Topotante's Soul Core of Dampening"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Citaqualotl's Soul Core of Foulness（0.0936D/件）
-    Class "Augment"
-    BaseType == "Citaqualotl's Soul Core of Foulness"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Zalatl's Soul Core of Insulation（0.0844D/件）
-    Class "Augment"
-    BaseType == "Zalatl's Soul Core of Insulation"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Tacati's Soul Core of Affliction（0.0648D/件）
-    Class "Augment"
-    BaseType == "Tacati's Soul Core of Affliction"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Uromoti's Soul Core of Attenuation（0.0608D/件）
+Show # 国服市集分档 - Uromoti's Soul Core of Attenuation（0.107D/件）
     Class "Augment"
     BaseType == "Uromoti's Soul Core of Attenuation"
     SetTextColor 255 128 0
@@ -2082,9 +2004,45 @@ Show # 国服市集分档 - Uromoti's Soul Core of Attenuation（0.0608D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Atmohua's Soul Core of Retreat（0.058D/件）
+Show # 国服市集分档 - Citaqualotl's Soul Core of Foulness（0.103D/件）
+    Class "Augment"
+    BaseType == "Citaqualotl's Soul Core of Foulness"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Atmohua's Soul Core of Retreat（0.0792D/件）
     Class "Augment"
     BaseType == "Atmohua's Soul Core of Retreat"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Topotante's Soul Core of Dampening（0.0707D/件）
+    Class "Augment"
+    BaseType == "Topotante's Soul Core of Dampening"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Zalatl's Soul Core of Insulation（0.0693D/件）
+    Class "Augment"
+    BaseType == "Zalatl's Soul Core of Insulation"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Tacati's Soul Core of Affliction（0.0534D/件）
+    Class "Augment"
+    BaseType == "Tacati's Soul Core of Affliction"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -2112,7 +2070,19 @@ Show # 特殊通货 - 灵魂核心 - 0.4新增核心
     MinimapIcon 1 Yellow Star
     PlayEffect Yellow
 
-Show # 国服市集分档 - Jiquani's Soul Core of Severing（9.63D/件）
+Show # 国服市集分档 - Jiquani's Soul Core of Quaking（58.5D/件）
+    Class "Augment"
+    BaseType == "Jiquani's Soul Core of Quaking"
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
+
+Show # 国服市集分档 - Jiquani's Soul Core of Severing（20.8D/件）
     Class "Augment"
     BaseType == "Jiquani's Soul Core of Severing"
     SetTextColor 255 255 255
@@ -2124,7 +2094,19 @@ Show # 国服市集分档 - Jiquani's Soul Core of Severing（9.63D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Jiquani's Soul Core of Radiance（4.55D/件）
+Show # 国服市集分档 - Atziri's Soul Core of Devotion（2.62D/件）
+    Class "Augment"
+    BaseType == "Atziri's Soul Core of Devotion"
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
+
+Show # 国服市集分档 - Jiquani's Soul Core of Radiance（1D/件）
     Class "Augment"
     BaseType == "Jiquani's Soul Core of Radiance"
     SetTextColor 255 0 0
@@ -2136,31 +2118,31 @@ Show # 国服市集分档 - Jiquani's Soul Core of Radiance（4.55D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Jiquani's Soul Core of Quaking（1.9D/件）
-    Class "Augment"
-    BaseType == "Jiquani's Soul Core of Quaking"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
-
-Show # 国服市集分档 - Atziri's Soul Core of Vitality（1.08D/件）
+Show # 国服市集分档 - Atziri's Soul Core of Vitality（0.746D/件）
     Class "Augment"
     BaseType == "Atziri's Soul Core of Vitality"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Jiquani's Soul Core of Malediction（0.882D/件）
+Show # 国服市集分档 - Jiquani's Soul Core of Automation（0.735D/件）
+    Class "Augment"
+    BaseType == "Jiquani's Soul Core of Automation"
+    SetTextColor 0 0 255
+    SetBackgroundColor 255 255 255
+    SetBorderColor 0 0 255
+    SetFontSize 50
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
+
+Show # 国服市集分档 - Jiquani's Soul Core of Malediction（0.582D/件）
     Class "Augment"
     BaseType == "Jiquani's Soul Core of Malediction"
     SetTextColor 0 0 255
@@ -2172,67 +2154,28 @@ Show # 国服市集分档 - Jiquani's Soul Core of Malediction（0.882D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Atziri's Soul Core of Alacrity（0.773D/件）
+Show # 国服市集分档 - Jiquani's Soul Core of Rippling（0.27D/件）
+    Class "Augment"
+    BaseType == "Jiquani's Soul Core of Rippling"
+    SetTextColor 0 0 255
+    SetBackgroundColor 255 255 255
+    SetBorderColor 0 0 255
+    SetFontSize 50
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
+
+Show # 国服市集分档 - Atziri's Soul Core of Alacrity（0.16D/件）
     Class "Augment"
     BaseType == "Atziri's Soul Core of Alacrity"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Atziri's Soul Core of Devotion（0.518D/件）
-    Class "Augment"
-    BaseType == "Atziri's Soul Core of Devotion"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Jiquani's Soul Core of Munitions（0.181D/件）
-    Class "Augment"
-    BaseType == "Jiquani's Soul Core of Munitions"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Jiquani's Soul Core of Snares（0.0806D/件）
-    Class "Augment"
-    BaseType == "Jiquani's Soul Core of Snares"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Jiquani's Soul Core of Squalls（0.0759D/件）
-    Class "Augment"
-    BaseType == "Jiquani's Soul Core of Squalls"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Hayoxi's Soul Core of Heatproofing（0.0608D/件）
-    Class "Augment"
-    BaseType == "Hayoxi's Soul Core of Heatproofing"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Jiquani's Soul Core of Abundance（0.0575D/件）
+Show # 国服市集分档 - Jiquani's Soul Core of Abundance（0.105D/件）
     Class "Augment"
     BaseType == "Jiquani's Soul Core of Abundance"
     SetTextColor 255 128 0
@@ -2241,27 +2184,18 @@ Show # 国服市集分档 - Jiquani's Soul Core of Abundance（0.0575D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Jiquani's Soul Core of Targeting（0.0563D/件）
+Show # 国服市集分档 - Atziri's Soul Core of Inoculation（0.0926D/件）
     Class "Augment"
-    BaseType == "Jiquani's Soul Core of Targeting"
+    BaseType == "Atziri's Soul Core of Inoculation"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Cholotl's Soul Core of War（0.0558D/件）
+Show # 国服市集分档 - Jiquani's Soul Core of Thundering（0.0805D/件）
     Class "Augment"
-    BaseType == "Cholotl's Soul Core of War"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Jiquani's Soul Core of Rallying（0.0504D/件）
-    Class "Augment"
-    BaseType == "Jiquani's Soul Core of Rallying"
+    BaseType == "Jiquani's Soul Core of Thundering"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -2282,17 +2216,17 @@ Show # 特殊通货 - 灵魂核心 - 全部核心
 # 2.4 特殊通货 - 魔符
 
 
-Show # 国服市集分档 - Fox Idol（49.2D/件）
+Show # 国服市集分档 - Fox Idol（0.274D/件）
     Class "Augment"
     BaseType == "Fox Idol"
-    SetTextColor 255 255 255
-    SetBackgroundColor 255 40 0 220
-    SetBorderColor 255 40 0 220
-    SetFontSize 45
+    SetTextColor 0 0 255
+    SetBackgroundColor 255 255 255
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
-    MinimapIcon 0 Red Star
-    PlayEffect Red
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
 Show # 特殊通货 - 魔符 - 超价魔符
     Class "Augment" 
@@ -2306,17 +2240,17 @@ Show # 特殊通货 - 魔符 - 超价魔符
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Rabbit Idol（1.01D/件）
+Show # 国服市集分档 - Rabbit Idol（0.263D/件）
     Class "Augment"
     BaseType == "Rabbit Idol"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
 Show # 特殊通货 - 魔符 - 有价魔符
     Class "Augment" 
@@ -2329,7 +2263,7 @@ Show # 特殊通货 - 魔符 - 有价魔符
     MinimapIcon 1 Pink Star
     PlayEffect Pink
 
-Show # 国服市集分档 - Bear Idol（0.0388D/件）
+Show # 国服市集分档 - Bear Idol（0.0258D/件）
     Class "Augment"
     BaseType == "Bear Idol"
     SetTextColor 0 0 0
@@ -2338,14 +2272,17 @@ Show # 国服市集分档 - Bear Idol（0.0388D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Primate Idol（0.0438D/件）
+Show # 国服市集分档 - Primate Idol（0.404D/件）
     Class "Augment"
     BaseType == "Primate Idol"
-    SetTextColor 0 0 0
-    SetBackgroundColor 255 165 0
-    SetBorderColor 0 0 0
-    SetFontSize 40
+    SetTextColor 0 0 255
+    SetBackgroundColor 255 255 255
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
 Show # 特殊通货 - 魔符 - 可捡魔符
     Class "Augment" 
@@ -2356,7 +2293,19 @@ Show # 特殊通货 - 魔符 - 可捡魔符
     SetFontSize 43 #点金色
     DisableDropSound True
 
-Show # 国服市集分档 - Hawk Idol（0.217D/件）
+Show # 国服市集分档 - Bat Idol（11.3D/件）
+    Class "Augment"
+    BaseType == "Bat Idol"
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
+
+Show # 国服市集分档 - Hawk Idol（0.165D/件）
     Class "Augment"
     BaseType == "Hawk Idol"
     SetTextColor 255 128 0
@@ -2365,16 +2314,7 @@ Show # 国服市集分档 - Hawk Idol（0.217D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Ox Idol（0.0856D/件）
-    Class "Augment"
-    BaseType == "Ox Idol"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Owl Idol（0.0527D/件）
+Show # 国服市集分档 - Owl Idol（0.0894D/件）
     Class "Augment"
     BaseType == "Owl Idol"
     SetTextColor 255 128 0
@@ -2519,7 +2459,7 @@ Show # 特殊通货 - 孕育器 - 瓦尔孕育器
 
 # 3.1  赛季通货 - 梦魇联盟
 
-Show # 国服市集分档 - Simulacrum（8.98D/件）
+Show # 国服市集分档 - Simulacrum（9.41D/件）
     Class "Map Fragment"
     BaseType == "Simulacrum"
     SetTextColor 255 255 255
@@ -2581,19 +2521,16 @@ Show # 赛季通货 - 梦魇联盟 - 迷雾碎片
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Potent Liquid Contempt（0.251D/件）
+Show # 国服市集分档 - Potent Liquid Contempt（0.247D/件）
     Class "Stackable Currency"
     BaseType == "Potent Liquid Contempt"
-    SetTextColor 0 0 255
+    SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
 
-Show # 国服市集分档 - Ancient Potent Liquid Contempt（1.38D/件）
+Show # 国服市集分档 - Ancient Potent Liquid Contempt（1.93D/件）
     Class "Stackable Currency"
     BaseType == "Ancient Potent Liquid Contempt"
     SetTextColor 255 0 0
@@ -2605,19 +2542,19 @@ Show # 国服市集分档 - Ancient Potent Liquid Contempt（1.38D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Potent Liquid Ferocity（0.875D/件）
+Show # 国服市集分档 - Potent Liquid Ferocity（2.67D/件）
     Class "Stackable Currency"
     BaseType == "Potent Liquid Ferocity"
-    SetTextColor 0 0 255
+    SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 0 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
 
-Show # 国服市集分档 - Concentrated Liquid Isolation（4.83D/件）
+Show # 国服市集分档 - Concentrated Liquid Isolation（2.46D/件）
     Class "Stackable Currency"
     BaseType == "Concentrated Liquid Isolation"
     SetTextColor 255 0 0
@@ -2641,19 +2578,19 @@ Show # 赛季通货 - 梦魇联盟 - 超价精炼
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Concentrated Liquid Suffering（1.59D/件）
+Show # 国服市集分档 - Concentrated Liquid Suffering（0.501D/件）
     Class "Stackable Currency"
     BaseType == "Concentrated Liquid Suffering"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Concentrated Liquid Fear（0.528D/件）
+Show # 国服市集分档 - Concentrated Liquid Fear（0.293D/件）
     Class "Stackable Currency"
     BaseType == "Concentrated Liquid Fear"
     SetTextColor 0 0 255
@@ -2677,19 +2614,16 @@ Show # 赛季通货 - 梦魇联盟 - 高价精炼
     MinimapIcon 0 Orange Cross
     PlayEffect Orange
 
-Show # 国服市集分档 - Ancient Potent Liquid Melancholy（0.26D/件）
+Show # 国服市集分档 - Ancient Potent Liquid Melancholy（0.0613D/件）
     Class "Stackable Currency"
     BaseType == "Ancient Potent Liquid Melancholy"
-    SetTextColor 0 0 255
+    SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
 
-Show # 国服市集分档 - Liquid Despair（0.134D/件）
+Show # 国服市集分档 - Liquid Despair（0.107D/件）
     Class "Stackable Currency"
     BaseType == "Liquid Despair"
     SetTextColor 255 128 0
@@ -2698,21 +2632,18 @@ Show # 国服市集分档 - Liquid Despair（0.134D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Ancient Concentrated Liquid Isolation（0.279D/件）
-    Class "Stackable Currency"
-    BaseType == "Ancient Concentrated Liquid Isolation"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
-
-Show # 国服市集分档 - Ancient Concentrated Liquid Suffering（0.0579D/件）
+Show # 国服市集分档 - Ancient Concentrated Liquid Suffering（0.187D/件）
     Class "Stackable Currency"
     BaseType == "Ancient Concentrated Liquid Suffering"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Ancient Potent Liquid Ferocity（0.108D/件）
+    Class "Stackable Currency"
+    BaseType == "Ancient Potent Liquid Ferocity"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -2730,22 +2661,13 @@ Show # 赛季通货 - 梦魇联盟 - 中价精炼
     MinimapIcon 1 Pink Cross
     PlayEffect Pink
 
-Show # 国服市集分档 - Ancient Liquid Despair（0.0342D/件）
+Show # 国服市集分档 - Ancient Liquid Despair（0.0395D/件）
     Class "Stackable Currency"
     BaseType == "Ancient Liquid Despair"
     SetTextColor 0 0 0
     SetBackgroundColor 255 165 0
     SetBorderColor 0 0 0
     SetFontSize 40
-    DisableDropSound True
-
-Show # 国服市集分档 - Ancient Concentrated Liquid Fear（0.0736D/件）
-    Class "Stackable Currency"
-    BaseType == "Ancient Concentrated Liquid Fear"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
     DisableDropSound True
 
 Show # 赛季通货 - 梦魇联盟 - 远古精炼
@@ -2755,6 +2677,15 @@ Show # 赛季通货 - 梦魇联盟 - 远古精炼
     SetBackgroundColor 14 247 235 195 #低阶碎片色
     SetBorderColor 255 255 255 160 #低阶价值色
     SetFontSize 41 #低阶碎片色
+    DisableDropSound True
+
+Show # 国服市集分档 - Liquid Disgust（0.0779D/件）
+    Class "Stackable Currency"
+    BaseType == "Liquid Disgust"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
 
 Show # 赛季通货 - 梦魇联盟 - 全部精炼
@@ -2792,17 +2723,17 @@ Show # 赛季通货 - 裂隙联盟 - 全部起源之礼(S28)
     MinimapIcon 1 Orange Cross
     PlayEffect Orange
 
-Show # 国服市集分档 - Breachstone（1.31D/件）
+Show # 国服市集分档 - Breachstone（0.879D/件）
     Class "Breachstone"
     BaseType == "Breachstone"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
 Show # 赛季通货 - 裂隙联盟 - 裂隙石
     Class "Breachstone"
@@ -2854,7 +2785,7 @@ Show # 赛季通货 - 裂隙联盟 - 裂隙碎片
     MinimapIcon 2 Blue Diamond
     PlayEffect Blue
 
-Show # 国服市集分档 - Refined Reaver Catalyst（0.593D/件）
+Show # 国服市集分档 - Refined Reaver Catalyst（0.799D/件）
     Class "Stackable Currency"
     BaseType == "Refined Reaver Catalyst"
     SetTextColor 0 0 255
@@ -2866,29 +2797,26 @@ Show # 国服市集分档 - Refined Reaver Catalyst（0.593D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Refined Sibilant Catalyst（0.371D/件）
+Show # 国服市集分档 - Refined Sibilant Catalyst（0.23D/件）
     Class "Stackable Currency"
     BaseType == "Refined Sibilant Catalyst"
-    SetTextColor 0 0 255
+    SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
 
-Show # 国服市集分档 - Refined Necrotic Catalyst（0.635D/件）
+Show # 国服市集分档 - Refined Necrotic Catalyst（4.06D/件）
     Class "Stackable Currency"
     BaseType == "Refined Necrotic Catalyst"
-    SetTextColor 0 0 255
+    SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 0 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
 
 Show # 赛季通货 - 裂隙联盟 - 超价催化剂
     Class "Stackable Currency"
@@ -2902,7 +2830,7 @@ Show # 赛季通货 - 裂隙联盟 - 超价催化剂
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Reaver Catalyst（0.201D/件）
+Show # 国服市集分档 - Reaver Catalyst（0.155D/件）
     Class "Stackable Currency"
     BaseType == "Reaver Catalyst"
     SetTextColor 255 128 0
@@ -2911,7 +2839,7 @@ Show # 国服市集分档 - Reaver Catalyst（0.201D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Sibilant Catalyst（0.153D/件）
+Show # 国服市集分档 - Sibilant Catalyst（0.191D/件）
     Class "Stackable Currency"
     BaseType == "Sibilant Catalyst"
     SetTextColor 255 128 0
@@ -2920,16 +2848,19 @@ Show # 国服市集分档 - Sibilant Catalyst（0.153D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Necrotic Catalyst（0.125D/件）
+Show # 国服市集分档 - Necrotic Catalyst（0.395D/件）
     Class "Stackable Currency"
     BaseType == "Necrotic Catalyst"
-    SetTextColor 255 128 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Refined Carapace Catalyst（0.0551D/件）
+Show # 国服市集分档 - Refined Carapace Catalyst（0.166D/件）
     Class "Stackable Currency"
     BaseType == "Refined Carapace Catalyst"
     SetTextColor 255 128 0
@@ -2950,7 +2881,7 @@ Show # 赛季通货 - 裂隙联盟 - 高价催化剂
     MinimapIcon 1 Pink Triangle
     PlayEffect Pink
 
-Show # 国服市集分档 - Skittering Catalyst（0.0144D/件）
+Show # 国服市集分档 - Skittering Catalyst（0.0278D/件）
     Class "Stackable Currency"
     BaseType == "Skittering Catalyst"
     SetTextColor 0 0 0
@@ -2959,7 +2890,7 @@ Show # 国服市集分档 - Skittering Catalyst（0.0144D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Refined Esh's Catalyst（0.104D/件）
+Show # 国服市集分档 - Refined Esh's Catalyst（0.158D/件）
     Class "Stackable Currency"
     BaseType == "Refined Esh's Catalyst"
     SetTextColor 255 128 0
@@ -2968,22 +2899,22 @@ Show # 国服市集分档 - Refined Esh's Catalyst（0.104D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Refined Flesh Catalyst（0.0276D/件）
+Show # 国服市集分档 - Refined Flesh Catalyst（0.0559D/件）
     Class "Stackable Currency"
     BaseType == "Refined Flesh Catalyst"
-    SetTextColor 0 0 0
-    SetBackgroundColor 255 165 0
-    SetBorderColor 0 0 0
-    SetFontSize 40
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Refined Uul-Netol's Catalyst（0.0243D/件）
+Show # 国服市集分档 - Refined Uul-Netol's Catalyst（0.064D/件）
     Class "Stackable Currency"
     BaseType == "Refined Uul-Netol's Catalyst"
-    SetTextColor 0 0 0
-    SetBackgroundColor 255 165 0
-    SetBorderColor 0 0 0
-    SetFontSize 40
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
 
 Show # 国服市集分档 - Refined Neural Catalyst（0.0203D/件）
@@ -2995,7 +2926,7 @@ Show # 国服市集分档 - Refined Neural Catalyst（0.0203D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Refined Skittering Catalyst（0.0452D/件）
+Show # 国服市集分档 - Refined Skittering Catalyst（0.038D/件）
     Class "Stackable Currency"
     BaseType == "Refined Skittering Catalyst"
     SetTextColor 0 0 0
@@ -3004,7 +2935,7 @@ Show # 国服市集分档 - Refined Skittering Catalyst（0.0452D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Refined Xoph's Catalyst（0.18D/件）
+Show # 国服市集分档 - Refined Xoph's Catalyst（0.19D/件）
     Class "Stackable Currency"
     BaseType == "Refined Xoph's Catalyst"
     SetTextColor 255 128 0
@@ -3013,7 +2944,7 @@ Show # 国服市集分档 - Refined Xoph's Catalyst（0.18D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Refined Chayula's Catalyst（0.043D/件）
+Show # 国服市集分档 - Refined Chayula's Catalyst（0.048D/件）
     Class "Stackable Currency"
     BaseType == "Refined Chayula's Catalyst"
     SetTextColor 0 0 0
@@ -3022,7 +2953,7 @@ Show # 国服市集分档 - Refined Chayula's Catalyst（0.043D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Refined Adaptive Catalyst（0.0137D/件）
+Show # 国服市集分档 - Refined Adaptive Catalyst（0.0412D/件）
     Class "Stackable Currency"
     BaseType == "Refined Adaptive Catalyst"
     SetTextColor 0 0 0
@@ -3031,7 +2962,7 @@ Show # 国服市集分档 - Refined Adaptive Catalyst（0.0137D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Tul's Catalyst（0.0432D/件）
+Show # 国服市集分档 - Tul's Catalyst（0.0424D/件）
     Class "Stackable Currency"
     BaseType == "Tul's Catalyst"
     SetTextColor 0 0 0
@@ -3040,7 +2971,7 @@ Show # 国服市集分档 - Tul's Catalyst（0.0432D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Esh's Catalyst（0.0384D/件）
+Show # 国服市集分档 - Esh's Catalyst（0.0476D/件）
     Class "Stackable Currency"
     BaseType == "Esh's Catalyst"
     SetTextColor 0 0 0
@@ -3049,7 +2980,7 @@ Show # 国服市集分档 - Esh's Catalyst（0.0384D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Xoph's Catalyst（0.0589D/件）
+Show # 国服市集分档 - Xoph's Catalyst（0.0539D/件）
     Class "Stackable Currency"
     BaseType == "Xoph's Catalyst"
     SetTextColor 255 128 0
@@ -3058,16 +2989,16 @@ Show # 国服市集分档 - Xoph's Catalyst（0.0589D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Neural Catalyst（0.0472D/件）
+Show # 国服市集分档 - Neural Catalyst（0.0595D/件）
     Class "Stackable Currency"
     BaseType == "Neural Catalyst"
-    SetTextColor 0 0 0
-    SetBackgroundColor 255 165 0
-    SetBorderColor 0 0 0
-    SetFontSize 40
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Refined Tul's Catalyst（0.18D/件）
+Show # 国服市集分档 - Refined Tul's Catalyst（0.0978D/件）
     Class "Stackable Currency"
     BaseType == "Refined Tul's Catalyst"
     SetTextColor 255 128 0
@@ -3098,6 +3029,24 @@ Show # 赛季通货 - 裂隙联盟 - 新增催化剂
     CustomAlertSound "文子过滤音效\催化剂.mp3"
     MinimapIcon 2 Cyan Triangle
     PlayEffect Cyan
+
+Show # 国服市集分档 - Flesh Catalyst（0.0667D/件）
+    Class "Stackable Currency"
+    BaseType == "Flesh Catalyst"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Chayula's Catalyst（0.053D/件）
+    Class "Stackable Currency"
+    BaseType == "Chayula's Catalyst"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
 
 Show # 赛季通货 - 裂隙联盟 - 全部催化剂
     Class "Stackable Currency"
@@ -3220,7 +3169,7 @@ Show # 赛季通货 - 探险联盟 - 高等探险日志79+
     MinimapIcon 0 Orange Star
     PlayEffect Orange
 
-Show # 国服市集分档 - Expedition Logbook（0.158D/件）
+Show # 国服市集分档 - Expedition Logbook（0.0843D/件）
     Class "Expedition Logbook"
     BaseType == "Expedition Logbook"
     SetTextColor 255 128 0
@@ -3243,7 +3192,7 @@ Show # 赛季通货 - 探险联盟 - 探险日志
 
 # 3.4  赛季通货 - 驱灵联盟
 
-Show # 国服市集分档 - Omen of Chance（8.47D/件）
+Show # 国服市集分档 - Omen of Chance（6.98D/件）
     Class "Omen"
     BaseType == "Omen of Chance"
     SetTextColor 255 255 255
@@ -3255,7 +3204,7 @@ Show # 国服市集分档 - Omen of Chance（8.47D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Omen of Light（16D/件）
+Show # 国服市集分档 - Omen of Light（24.1D/件）
     Class "Omen"
     BaseType == "Omen of Light"
     SetTextColor 255 255 255
@@ -3267,7 +3216,7 @@ Show # 国服市集分档 - Omen of Light（16D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Omen of Sinistral Annulment（5.32D/件）
+Show # 国服市集分档 - Omen of Sinistral Annulment（7.73D/件）
     Class "Omen"
     BaseType == "Omen of Sinistral Annulment"
     SetTextColor 255 255 255
@@ -3279,7 +3228,7 @@ Show # 国服市集分档 - Omen of Sinistral Annulment（5.32D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Omen of Sinistral Erasure（5.27D/件）
+Show # 国服市集分档 - Omen of Sinistral Erasure（7.84D/件）
     Class "Omen"
     BaseType == "Omen of Sinistral Erasure"
     SetTextColor 255 255 255
@@ -3291,19 +3240,19 @@ Show # 国服市集分档 - Omen of Sinistral Erasure（5.27D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Omen of Whittling（4.94D/件）
+Show # 国服市集分档 - Omen of Whittling（6.2D/件）
     Class "Omen"
     BaseType == "Omen of Whittling"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
     SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
 
-Show # 国服市集分档 - Omen of Dextral Erasure（6.5D/件）
+Show # 国服市集分档 - Omen of Dextral Erasure（8.66D/件）
     Class "Omen"
     BaseType == "Omen of Dextral Erasure"
     SetTextColor 255 255 255
@@ -3315,7 +3264,7 @@ Show # 国服市集分档 - Omen of Dextral Erasure（6.5D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Omen of Dextral Annulment（6.56D/件）
+Show # 国服市集分档 - Omen of Dextral Annulment（8.75D/件）
     Class "Omen"
     BaseType == "Omen of Dextral Annulment"
     SetTextColor 255 255 255
@@ -3327,7 +3276,7 @@ Show # 国服市集分档 - Omen of Dextral Annulment（6.56D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Aldur's Saga（38.1D/件）
+Show # 国服市集分档 - Aldur's Saga（110D/件）
     Class "Omen"
     BaseType == "Aldur's Saga"
     SetTextColor 255 255 255
@@ -3351,7 +3300,7 @@ Show # 赛季通货 - 驱灵联盟 - 超价预兆
     MinimapIcon 0 Red Cross
     PlayEffect Red
 
-Show # 国服市集分档 - Omen of Abyssal Echoes（1.61D/件）
+Show # 国服市集分档 - Omen of Abyssal Echoes（2.49D/件）
     Class "Omen"
     BaseType == "Omen of Abyssal Echoes"
     SetTextColor 255 0 0
@@ -3363,7 +3312,7 @@ Show # 国服市集分档 - Omen of Abyssal Echoes（1.61D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Omen of Secret Compartments（0.0921D/件）
+Show # 国服市集分档 - Omen of Secret Compartments（0.108D/件）
     Class "Omen"
     BaseType == "Omen of Secret Compartments"
     SetTextColor 255 128 0
@@ -3372,7 +3321,7 @@ Show # 国服市集分档 - Omen of Secret Compartments（0.0921D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of Sanctification（0.456D/件）
+Show # 国服市集分档 - Omen of Sanctification（0.47D/件）
     Class "Omen"
     BaseType == "Omen of Sanctification"
     SetTextColor 0 0 255
@@ -3384,7 +3333,7 @@ Show # 国服市集分档 - Omen of Sanctification（0.456D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Omen of Sinistral Crystallisation（0.0984D/件）
+Show # 国服市集分档 - Omen of Sinistral Crystallisation（0.124D/件）
     Class "Omen"
     BaseType == "Omen of Sinistral Crystallisation"
     SetTextColor 255 128 0
@@ -3393,7 +3342,7 @@ Show # 国服市集分档 - Omen of Sinistral Crystallisation（0.0984D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of Dextral Crystallisation（0.154D/件）
+Show # 国服市集分档 - Omen of Dextral Crystallisation（0.222D/件）
     Class "Omen"
     BaseType == "Omen of Dextral Crystallisation"
     SetTextColor 255 128 0
@@ -3402,19 +3351,16 @@ Show # 国服市集分档 - Omen of Dextral Crystallisation（0.154D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of the Hunt（0.278D/件）
+Show # 国服市集分档 - Omen of the Hunt（0.245D/件）
     Class "Omen"
     BaseType == "Omen of the Hunt"
-    SetTextColor 0 0 255
+    SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
 
-Show # 国服市集分档 - Uhtred's Saga（0.46D/件）
+Show # 国服市集分档 - Uhtred's Saga（0.53D/件）
     Class "Omen"
     BaseType == "Uhtred's Saga"
     SetTextColor 0 0 255
@@ -3426,7 +3372,7 @@ Show # 国服市集分档 - Uhtred's Saga（0.46D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Olroth's Saga（0.303D/件）
+Show # 国服市集分档 - Olroth's Saga（0.908D/件）
     Class "Omen"
     BaseType == "Olroth's Saga"
     SetTextColor 0 0 255
@@ -3450,7 +3396,7 @@ Show # 赛季通货 - 驱灵联盟 - 高价预兆
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Omen of Amelioration（0.0552D/件）
+Show # 国服市集分档 - Omen of Amelioration（0.0871D/件）
     Class "Omen"
     BaseType == "Omen of Amelioration"
     SetTextColor 255 128 0
@@ -3459,16 +3405,16 @@ Show # 国服市集分档 - Omen of Amelioration（0.0552D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国际服市集分档 - Omen of Sinistral Exaltation（0.0821D/件）
+Show # 国服市集分档 - Omen of Sinistral Exaltation（0.0275D/件）
     Class "Omen"
     BaseType == "Omen of Sinistral Exaltation"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetTextColor 0 0 0
+    SetBackgroundColor 255 165 0
+    SetBorderColor 0 0 0
+    SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of Dextral Exaltation（0.0133D/件）
+Show # 国服市集分档 - Omen of Dextral Exaltation（0.00869D/件）
     Class "Omen"
     BaseType == "Omen of Dextral Exaltation"
     SetTextColor 0 0 0
@@ -3477,7 +3423,7 @@ Show # 国服市集分档 - Omen of Dextral Exaltation（0.0133D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of Catalysing Exaltation（0.0435D/件）
+Show # 国服市集分档 - Omen of Catalysing Exaltation（0.0441D/件）
     Class "Omen"
     BaseType == "Omen of Catalysing Exaltation"
     SetTextColor 0 0 0
@@ -3510,7 +3456,7 @@ Show # 国服市集分档 - Omen of Catalysing Exaltation（0.0435D/件）
 # [1.0 已移除]     MinimapIcon 1 Pink Circle
 # [1.0 已移除]     PlayEffect Pink
 
-Show # 国服市集分档 - Omen of the Ancients（0.027D/件）
+Show # 国服市集分档 - Omen of the Ancients（0.029D/件）
     Class "Omen"
     BaseType == "Omen of the Ancients"
     SetTextColor 0 0 0
@@ -3519,16 +3465,7 @@ Show # 国服市集分档 - Omen of the Ancients（0.027D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Vorana's Saga（0.121D/件）
-    Class "Omen"
-    BaseType == "Vorana's Saga"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Medved's Saga（0.12D/件）
+Show # 国服市集分档 - Medved's Saga（0.156D/件）
     Class "Omen"
     BaseType == "Medved's Saga"
     SetTextColor 255 128 0
@@ -3537,9 +3474,18 @@ Show # 国服市集分档 - Medved's Saga（0.12D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of the Blessed（0.115D/件）
+Show # 国服市集分档 - Omen of the Blessed（0.133D/件）
     Class "Omen"
     BaseType == "Omen of the Blessed"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Vorana's Saga（0.106D/件）
+    Class "Omen"
+    BaseType == "Vorana's Saga"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -3579,7 +3525,7 @@ Show # 赛季通货 - 驱灵联盟 - 秘符赛季预兆
 # [1.0 已移除]     SetFontSize 45
 # [1.0 已移除]     DisableDropSound True
 
-Show # 国服市集分档 - Omen of Greater Exaltation（0.0125D/件）
+Show # 国服市集分档 - Omen of Greater Exaltation（0.00534D/件）
     Class "Omen"
     BaseType == "Omen of Greater Exaltation"
     SetTextColor 0 0 0
@@ -3588,7 +3534,7 @@ Show # 国服市集分档 - Omen of Greater Exaltation（0.0125D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of Bartering（0.0122D/件）
+Show # 国服市集分档 - Omen of Bartering（0.0106D/件）
     Class "Omen"
     BaseType == "Omen of Bartering"
     SetTextColor 0 0 0
@@ -3597,7 +3543,7 @@ Show # 国服市集分档 - Omen of Bartering（0.0122D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of Putrefaction（0.0416D/件）
+Show # 国服市集分档 - Omen of Putrefaction（0.049D/件）
     Class "Omen"
     BaseType == "Omen of Putrefaction"
     SetTextColor 0 0 0
@@ -3606,16 +3552,19 @@ Show # 国服市集分档 - Omen of Putrefaction（0.0416D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of Dextral Necromancy（0.106D/件）
+Show # 国服市集分档 - Omen of Dextral Necromancy（0.393D/件）
     Class "Omen"
     BaseType == "Omen of Dextral Necromancy"
-    SetTextColor 255 128 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Omen of Resurgence（0.00733D/件）
+Show # 国服市集分档 - Omen of Resurgence（0.00443D/件）
     Class "Omen"
     BaseType == "Omen of Resurgence"
     SetTextColor 0 0 0
@@ -3624,7 +3573,7 @@ Show # 国服市集分档 - Omen of Resurgence（0.00733D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Omen of Sinistral Necromancy（0.174D/件）
+Show # 国服市集分档 - Omen of Sinistral Necromancy（0.214D/件）
     Class "Omen"
     BaseType == "Omen of Sinistral Necromancy"
     SetTextColor 255 128 0
@@ -3742,7 +3691,7 @@ Show # 赛季通货 - 深渊联盟 - 赦令碎片
     MinimapIcon 2 Blue Diamond
     PlayEffect Blue
 
-Show # 国服市集分档 - Ancient Collarbone（2.57D/件）
+Show # 国服市集分档 - Ancient Collarbone（1.8D/件）
     Class "Stackable Currency"
     BaseType == "Ancient Collarbone"
     SetTextColor 255 0 0
@@ -3754,7 +3703,7 @@ Show # 国服市集分档 - Ancient Collarbone（2.57D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Ancient Jawbone（7.11D/件）
+Show # 国服市集分档 - Ancient Jawbone（10D/件）
     Class "Stackable Currency"
     BaseType == "Ancient Jawbone"
     SetTextColor 255 255 255
@@ -3766,7 +3715,7 @@ Show # 国服市集分档 - Ancient Jawbone（7.11D/件）
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Ancient Rib（1.88D/件）
+Show # 国服市集分档 - Ancient Rib（2.15D/件）
     Class "Stackable Currency"
     BaseType == "Ancient Rib"
     SetTextColor 255 0 0
@@ -3778,29 +3727,29 @@ Show # 国服市集分档 - Ancient Rib（1.88D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Preserved Cranium（1.5D/件）
+Show # 国服市集分档 - Preserved Cranium（0.955D/件）
     Class "Stackable Currency"
     BaseType == "Preserved Cranium"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Altered Collarbone（1.51D/件）
+Show # 国服市集分档 - Altered Collarbone（0.712D/件）
     Class "Stackable Currency"
     BaseType == "Altered Collarbone"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
 Show # 赛季通货 - 深渊联盟 - 高价骨通货
     Class "Stackable Currency"
@@ -3814,13 +3763,13 @@ Show # 赛季通货 - 深渊联盟 - 高价骨通货
     MinimapIcon 1 Orange Triangle
     PlayEffect Orange
 
-Show # 国服市集分档 - Preserved Collarbone（0.0735D/件）
+Show # 国服市集分档 - Preserved Collarbone（0.0238D/件）
     Class "Stackable Currency"
     BaseType == "Preserved Collarbone"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetTextColor 0 0 0
+    SetBackgroundColor 255 165 0
+    SetBorderColor 0 0 0
+    SetFontSize 40
     DisableDropSound True
 
 Show # 赛季通货 - 深渊联盟 - 有价骨通货
@@ -3835,7 +3784,7 @@ Show # 赛季通货 - 深渊联盟 - 有价骨通货
     MinimapIcon 1 Pink Triangle
     PlayEffect Pink
 
-Show # 国服市集分档 - Preserved Jawbone（0.0106D/件）
+Show # 国服市集分档 - Preserved Jawbone（0.0109D/件）
     Class "Stackable Currency"
     BaseType == "Preserved Jawbone"
     SetTextColor 0 0 0
@@ -3856,7 +3805,7 @@ Show # 赛季通货 - 深渊联盟 - 颚骨，头骨，椎骨
     MinimapIcon 2 Cyan Triangle
     PlayEffect Cyan
 
-Show # 国服市集分档 - Preserved Rib（0.0166D/件）
+Show # 国服市集分档 - Preserved Rib（0.00747D/件）
     Class "Stackable Currency"
     BaseType == "Preserved Rib"
     SetTextColor 0 0 0
@@ -3892,7 +3841,7 @@ Show # 赛季通货 - 深渊联盟 - 锁骨
 
 # 3.5  赛季通货 - 神庙联盟
 
-Show # 国服市集分档 - Vaal Cultivation Orb（1.64D/件）
+Show # 国服市集分档 - Vaal Cultivation Orb（1.46D/件）
     Class "Stackable Currency"
     BaseType == "Vaal Cultivation Orb"
     SetTextColor 255 0 0
@@ -3916,7 +3865,7 @@ Show # 赛季通货 - 神庙联盟 - 瓦尔栽培石
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Ancient Infuser（0.109D/件）
+Show # 国服市集分档 - Ancient Infuser（0.0572D/件）
     Class "Stackable Currency"
     BaseType == "Ancient Infuser"
     SetTextColor 255 128 0
@@ -3936,7 +3885,7 @@ Show # 赛季通货 - 神庙联盟 -  远古灌注器
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Orb of Extraction（1.71D/件）
+Show # 国服市集分档 - Orb of Extraction（2.33D/件）
     Class "Stackable Currency"
     BaseType == "Orb of Extraction"
     SetTextColor 255 0 0
@@ -3960,7 +3909,7 @@ Show # 赛季通货 - 神庙联盟 -  萃取石
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Crystallised Corruption（0.668D/件）
+Show # 国服市集分档 - Crystallised Corruption（0.546D/件）
     Class "Stackable Currency"
     BaseType == "Crystallised Corruption"
     SetTextColor 0 0 255
@@ -3984,17 +3933,14 @@ Show # 赛季通货 - 神庙联盟 - 腐化结晶
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Vaal Armourer's Infuser（0.266D/件）
+Show # 国服市集分档 - Vaal Armourer's Infuser（0.183D/件）
     Class "Stackable Currency"
     BaseType == "Vaal Armourer's Infuser"
-    SetTextColor 0 0 255
+    SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
 
 Show # 赛季通货 - 神庙联盟 - 瓦尔护甲灌注器
     Class "Stackable Currency"
@@ -4008,17 +3954,14 @@ Show # 赛季通货 - 神庙联盟 - 瓦尔护甲灌注器
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Vaal Blacksmith's Infuser（0.356D/件）
+Show # 国服市集分档 - Vaal Blacksmith's Infuser（0.2D/件）
     Class "Stackable Currency"
     BaseType == "Vaal Blacksmith's Infuser"
-    SetTextColor 0 0 255
+    SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
 
 Show # 赛季通货 - 神庙联盟 - 瓦尔武器灌注器
     Class "Stackable Currency"
@@ -4043,7 +3986,7 @@ Show # 赛季通货 - 神庙联盟 - 瓦尔饰品灌注器
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Vaal Catalysing Infuser（1.24D/件）
+Show # 国服市集分档 - Vaal Catalysing Infuser（1.83D/件）
     Class "Stackable Currency"
     BaseType == "Vaal Catalysing Infuser"
     SetTextColor 255 0 0
@@ -4067,7 +4010,7 @@ Show # 赛季通货 - 神庙联盟 - 瓦尔法杖灌注器
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Architect's Orb（1.93D/件）
+Show # 国服市集分档 - Architect's Orb（2.97D/件）
     Class "Stackable Currency"
     BaseType == "Architect's Orb"
     SetTextColor 255 0 0
@@ -4091,7 +4034,7 @@ Show # 赛季通货 - 神庙联盟 -  匠造石
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Core Destabiliser（0.679D/件）
+Show # 国服市集分档 - Core Destabiliser（0.415D/件）
     Class "Stackable Currency"
     BaseType == "Core Destabiliser"
     SetTextColor 0 0 255
@@ -4118,7 +4061,7 @@ Show # 赛季通货 - 神庙联盟 -  核心破坏器
 
 # 3.6 赛季通货 - 秘符联盟
 
-Show # 国服市集分档 - Perfect Flux（29.4D/件）
+Show # 国服市集分档 - Perfect Flux（38.4D/件）
     Class "Stackable Currency"
     BaseType == "Perfect Flux"
     SetTextColor 255 255 255
@@ -4142,7 +4085,7 @@ Show # 赛季通货 - 秘符联盟 - 完美溶剂
     MinimapIcon 0 Red Circle
     PlayEffect Red
 
-Show # 国服市集分档 - Celestial Alloy（0.818D/件）
+Show # 国服市集分档 - Celestial Alloy（0.935D/件）
     Class "Stackable Currency"
     BaseType == "Celestial Alloy"
     SetTextColor 0 0 255
@@ -4154,17 +4097,14 @@ Show # 国服市集分档 - Celestial Alloy（0.818D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Olroth's Crest of the Sun（0.409D/件）
+Show # 国服市集分档 - Olroth's Crest of the Sun（0.207D/件）
     Class "Stackable Currency"
     BaseType == "Olroth's Crest of the Sun"
-    SetTextColor 0 0 255
+    SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 128 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
 
 Show # 赛季通货 - 秘符联盟 - 超价通货
     Class "Stackable Currency"
@@ -4178,7 +4118,7 @@ Show # 赛季通货 - 秘符联盟 - 超价通货
     MinimapIcon 0 Red Circle
     PlayEffect Red
 
-Show # 国服市集分档 - Transcendent Alloy（0.0619D/件）
+Show # 国服市集分档 - Transcendent Alloy（0.0637D/件）
     Class "Stackable Currency"
     BaseType == "Transcendent Alloy"
     SetTextColor 255 128 0
@@ -4187,7 +4127,7 @@ Show # 国服市集分档 - Transcendent Alloy（0.0619D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Warding Starlit Ore（0.223D/件）
+Show # 国服市集分档 - Warding Starlit Ore（0.126D/件）
     Class "Stackable Currency"
     BaseType == "Warding Starlit Ore"
     SetTextColor 255 128 0
@@ -4208,7 +4148,7 @@ Show # 赛季通货 - 秘符联盟 - 高价通货
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Void Flux（0.109D/件）
+Show # 国服市集分档 - Void Flux（0.0762D/件）
     Class "Stackable Currency"
     BaseType == "Void Flux"
     SetTextColor 255 128 0
@@ -4217,7 +4157,7 @@ Show # 国服市集分档 - Void Flux（0.109D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Prismatic Alloy（0.0277D/件）
+Show # 国服市集分档 - Prismatic Alloy（0.0129D/件）
     Class "Stackable Currency"
     BaseType == "Prismatic Alloy"
     SetTextColor 0 0 0
@@ -4226,18 +4166,9 @@ Show # 国服市集分档 - Prismatic Alloy（0.0277D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Sovereign Alloy（0.0969D/件）
+Show # 国服市集分档 - Sovereign Alloy（0.0597D/件）
     Class "Stackable Currency"
     BaseType == "Sovereign Alloy"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Protective Alloy（0.0503D/件）
-    Class "Stackable Currency"
-    BaseType == "Protective Alloy"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -4256,7 +4187,7 @@ Show # 赛季通货 - 秘符联盟 - 有价通货
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Swift Alloy（0.0111D/件）
+Show # 国服市集分档 - Swift Alloy（0.0178D/件）
     Class "Stackable Currency"
     BaseType == "Swift Alloy"
     SetTextColor 0 0 0
@@ -4265,36 +4196,9 @@ Show # 国服市集分档 - Swift Alloy（0.0111D/件）
     SetFontSize 40
     DisableDropSound True
 
-Show # 国服市集分档 - Chilling Flux（0.0596D/件）
+Show # 国服市集分档 - Chilling Flux（0.0551D/件）
     Class "Stackable Currency"
     BaseType == "Chilling Flux"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Blazing Flux（0.0594D/件）
-    Class "Stackable Currency"
-    BaseType == "Blazing Flux"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Crackling Flux（0.0573D/件）
-    Class "Stackable Currency"
-    BaseType == "Crackling Flux"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Revered Starlit Ore（0.0503D/件）
-    Class "Stackable Currency"
-    BaseType == "Revered Starlit Ore"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -4312,7 +4216,7 @@ Show # 赛季通货 - 秘符联盟 - 可捡通货
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Cryptic Key（0.0874D/件）
+Show # 国服市集分档 - Cryptic Key（0.0542D/件）
     Class "Stackable Currency"
     BaseType == "Cryptic Key"
     SetTextColor 255 128 0
@@ -4380,7 +4284,7 @@ Show # 赛季通货 - 秘符联盟 - 合金通货
     MinimapIcon 1 Pink Triangle
     PlayEffect Pink
 
-Show # 国服市集分档 - Vorana's Crest of the Scythe（0.00386D/件）
+Show # 国服市集分档 - Vorana's Crest of the Scythe（0.00347D/件）
     Class "Stackable Currency"
     BaseType == "Vorana's Crest of the Scythe"
     SetTextColor 0 0 0
@@ -4426,55 +4330,55 @@ Show # 赛季通货 - 秘符联盟 - 维金
 
 # 3.7 赛季通货 - 征服者联盟（1.0 新增）
 
-Show # 国服市集分档 - Sovereign Iron（2.83D/件）
+Show # 国服市集分档 - Mark of Silas（53.6D/件）
+    Class "Stackable Currency"
+    BaseType == "Mark of Silas"
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
+
+Show # 国服市集分档 - Sovereign Iron（9.21D/件）
     Class "Stackable Currency"
     BaseType == "Sovereign Iron"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
     SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
 
-Show # 国服市集分档 - Eternal Gold（2.57D/件）
+Show # 国服市集分档 - Eternal Gold（6.37D/件）
     Class "Stackable Currency"
     BaseType == "Eternal Gold"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
     SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
 
-Show # 国服市集分档 - Undying Hide（2.53D/件）
+Show # 国服市集分档 - Undying Hide（5.41D/件）
     Class "Stackable Currency"
     BaseType == "Undying Hide"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
     SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Star
+    PlayEffect Red
 
-Show # 国服市集分档 - Auric Gold（1.78D/件）
-    Class "Stackable Currency"
-    BaseType == "Auric Gold"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
-
-Show # 国服市集分档 - Sanguine Iron（1.3D/件）
+Show # 国服市集分档 - Sanguine Iron（2.73D/件）
     Class "Stackable Currency"
     BaseType == "Sanguine Iron"
     SetTextColor 255 0 0
@@ -4486,31 +4390,31 @@ Show # 国服市集分档 - Sanguine Iron（1.3D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Mark of Silas（0.774D/件）
+Show # 国服市集分档 - Auric Gold（2.27D/件）
     Class "Stackable Currency"
-    BaseType == "Mark of Silas"
-    SetTextColor 0 0 255
+    BaseType == "Auric Gold"
+    SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 0 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
 
-Show # 国服市集分档 - Bloodvial of Komaki（0.366D/件）
+Show # 国服市集分档 - Bloodvial of Komaki（1.07D/件）
     Class "Stackable Currency"
     BaseType == "Bloodvial of Komaki"
-    SetTextColor 0 0 255
+    SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 0 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
 
-Show # 国服市集分档 - Raw Bloodstone（0.295D/件）
+Show # 国服市集分档 - Raw Bloodstone（0.661D/件）
     Class "Stackable Currency"
     BaseType == "Raw Bloodstone"
     SetTextColor 0 0 255
@@ -4522,7 +4426,7 @@ Show # 国服市集分档 - Raw Bloodstone（0.295D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Bloodvial of Eldra（0.286D/件）
+Show # 国服市集分档 - Bloodvial of Eldra（0.555D/件）
     Class "Stackable Currency"
     BaseType == "Bloodvial of Eldra"
     SetTextColor 0 0 255
@@ -4534,27 +4438,33 @@ Show # 国服市集分档 - Bloodvial of Eldra（0.286D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Incurable Hide（0.242D/件）
+Show # 国服市集分档 - Incurable Hide（0.402D/件）
     Class "Stackable Currency"
     BaseType == "Incurable Hide"
-    SetTextColor 255 128 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Bloodvial of Sevira（0.162D/件）
+Show # 国服市集分档 - Bloodvial of Sevira（0.355D/件）
     Class "Stackable Currency"
     BaseType == "Bloodvial of Sevira"
-    SetTextColor 255 128 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Bloodvial of Rithva（0.0652D/件）
+Show # 国服市集分档 - Sanguar Resin（0.0985D/件）
     Class "Stackable Currency"
-    BaseType == "Bloodvial of Rithva"
+    BaseType == "Sanguar Resin"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -4670,7 +4580,7 @@ Show # 地图类 - 升华试炼物品 - 全部遗物
 	
 # 4.2 地图类 - 碎片类
 
-Show # 国服市集分档 - Faded Crisis Fragment（2.95D/件）
+Show # 国服市集分档 - Faded Crisis Fragment（3.33D/件）
     Class "Pinnacle Keys"
     BaseType == "Faded Crisis Fragment"
     SetTextColor 255 0 0
@@ -4682,7 +4592,7 @@ Show # 国服市集分档 - Faded Crisis Fragment（2.95D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Origin Core（1.88D/件）
+Show # 国服市集分档 - Origin Core（1.84D/件）
     Class "Pinnacle Keys"
     BaseType == "Origin Core"
     SetTextColor 255 0 0
@@ -4694,19 +4604,19 @@ Show # 国服市集分档 - Origin Core（1.88D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Origin Spark（1.11D/件）
+Show # 国服市集分档 - Origin Spark（0.987D/件）
     Class "Pinnacle Keys"
     BaseType == "Origin Spark"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
+    SetBorderColor 0 0 255
+    SetFontSize 50
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Circle
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\通货.mp3"
+    MinimapIcon 1 Pink Circle
+    PlayEffect Pink
 
-Show # 国服市集分档 - Origin Cradle（0.5D/件）
+Show # 国服市集分档 - Origin Cradle（0.692D/件）
     Class "Pinnacle Keys"
     BaseType == "Origin Cradle"
     SetTextColor 0 0 255
@@ -4730,7 +4640,7 @@ Show # 地图类 - 碎片类 - 高价碎片类
     MinimapIcon 0 Red Star
     PlayEffect Red
 
-Show # 国服市集分档 - Head of the King（1.94D/件）
+Show # 国服市集分档 - Head of the King（3.41D/件）
     Class "Map Fragments"
     BaseType == "Head of the King"
     SetTextColor 255 0 0
@@ -4802,7 +4712,7 @@ Show # 地图类 - 碎片类 - 祖太魔偶
     MinimapIcon 1 Orange Star
     PlayEffect Orange
 
-Show # 国服市集分档 - Ancient Crisis Fragment（2.12D/件）
+Show # 国服市集分档 - Ancient Crisis Fragment（3.94D/件）
     Class "Pinnacle Keys"
     BaseType == "Ancient Crisis Fragment"
     SetTextColor 255 0 0
@@ -4814,7 +4724,7 @@ Show # 国服市集分档 - Ancient Crisis Fragment（2.12D/件）
     MinimapIcon 0 Orange Circle
     PlayEffect Orange
 
-Show # 国服市集分档 - Weathered Crisis Fragment（1.84D/件）
+Show # 国服市集分档 - Weathered Crisis Fragment（1.91D/件）
     Class "Pinnacle Keys"
     BaseType == "Weathered Crisis Fragment"
     SetTextColor 255 0 0
@@ -4837,7 +4747,7 @@ Show # 地图类 - 碎片类 - 巅峰钥匙
     MinimapIcon 1 Orange Star
     PlayEffect Orange
 
-Show # 国服市集分档 - Cowardly Fate（0.265D/件）
+Show # 国服市集分档 - Cowardly Fate（0.623D/件）
     Class "Map Fragments"
     BaseType == "Cowardly Fate"
     SetTextColor 0 0 255
@@ -4849,7 +4759,7 @@ Show # 国服市集分档 - Cowardly Fate（0.265D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Deadly Fate（0.258D/件）
+Show # 国服市集分档 - Deadly Fate（0.798D/件）
     Class "Map Fragments"
     BaseType == "Deadly Fate"
     SetTextColor 0 0 255
@@ -4861,7 +4771,7 @@ Show # 国服市集分档 - Deadly Fate（0.258D/件）
     MinimapIcon 1 Pink Circle
     PlayEffect Pink
 
-Show # 国服市集分档 - Victorious Fate（0.269D/件）
+Show # 国服市集分档 - Victorious Fate（0.643D/件）
     Class "Map Fragments"
     BaseType == "Victorious Fate"
     SetTextColor 0 0 255
@@ -4884,17 +4794,17 @@ Show # 地图碎片 - 碎片类 - 混沌试炼碎片
     MinimapIcon 0 Orange Diamond
     PlayEffect Orange
 
-Show # 国服市集分档 - An Audience with the King（0.979D/件）
+Show # 国服市集分档 - An Audience with the King（1.39D/件）
     Class "Map Fragments"
     BaseType == "An Audience with the King"
-    SetTextColor 0 0 255
+    SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 0 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\通货.mp3"
-    MinimapIcon 1 Pink Circle
-    PlayEffect Pink
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Circle
+    PlayEffect Orange
 
 Show # 地图碎片 - 碎片类 - 其他地图碎片
     Class "Map Fragments"
@@ -5639,7 +5549,7 @@ Show # 国服市集分档 - Garukhan's Resolve（0.5D/件）
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Atziri's Communion（153D/件）
+Show # 国服市集分档 - Atziri's Communion（248D/件）
     Class "Support Gem"
     BaseType == "Atziri's Communion"
     SetTextColor 255 255 255
@@ -5651,7 +5561,7 @@ Show # 国服市集分档 - Atziri's Communion（153D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Dialla's Desire（136D/件）
+Show # 国服市集分档 - Dialla's Desire（214D/件）
     Class "Support Gem"
     BaseType == "Dialla's Desire"
     SetTextColor 255 255 255
@@ -5663,7 +5573,7 @@ Show # 国服市集分档 - Dialla's Desire（136D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Rigwald's Ferocity（33.8D/件）
+Show # 国服市集分档 - Rigwald's Ferocity（81.4D/件）
     Class "Support Gem"
     BaseType == "Rigwald's Ferocity"
     SetTextColor 255 255 255
@@ -5675,7 +5585,7 @@ Show # 国服市集分档 - Rigwald's Ferocity（33.8D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Seraph's Heart（21.2D/件）
+Show # 国服市集分档 - Seraph's Heart（10.8D/件）
     Class "Support Gem"
     BaseType == "Seraph's Heart"
     SetTextColor 255 255 255
@@ -5687,7 +5597,7 @@ Show # 国服市集分档 - Seraph's Heart（21.2D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Rakiata's Flow（7.54D/件）
+Show # 国服市集分档 - Rakiata's Flow（18.4D/件）
     Class "Support Gem"
     BaseType == "Rakiata's Flow"
     SetTextColor 255 255 255
@@ -5699,7 +5609,7 @@ Show # 国服市集分档 - Rakiata's Flow（7.54D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Uhtred's Exodus（19.7D/件）
+Show # 国服市集分档 - Uhtred's Exodus（41D/件）
     Class "Support Gem"
     BaseType == "Uhtred's Exodus"
     SetTextColor 255 255 255
@@ -5711,7 +5621,7 @@ Show # 国服市集分档 - Uhtred's Exodus（19.7D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Her Declaration（45.4D/件）
+Show # 国服市集分档 - Her Declaration（86.1D/件）
     Class "Support Gem"
     BaseType == "Her Declaration"
     SetTextColor 255 255 255
@@ -5723,7 +5633,7 @@ Show # 国服市集分档 - Her Declaration（45.4D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Uul-Netol's Embrace（139D/件）
+Show # 国服市集分档 - Uul-Netol's Embrace（150D/件）
     Class "Support Gem"
     BaseType == "Uul-Netol's Embrace"
     SetTextColor 255 255 255
@@ -5735,7 +5645,7 @@ Show # 国服市集分档 - Uul-Netol's Embrace（139D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Tul's Stillness（21.2D/件）
+Show # 国服市集分档 - Tul's Stillness（20.4D/件）
     Class "Support Gem"
     BaseType == "Tul's Stillness"
     SetTextColor 255 255 255
@@ -5759,7 +5669,7 @@ Show # 技能类 - 血脉技能石 - 天价血脉辅助技能
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Uhtred's Augury（14.1D/件）
+Show # 国服市集分档 - Uhtred's Augury（21.2D/件）
     Class "Support Gem"
     BaseType == "Uhtred's Augury"
     SetTextColor 255 255 255
@@ -5771,7 +5681,7 @@ Show # 国服市集分档 - Uhtred's Augury（14.1D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Vorana's Siege（18.6D/件）
+Show # 国服市集分档 - Vorana's Siege（5.5D/件）
     Class "Support Gem"
     BaseType == "Vorana's Siege"
     SetTextColor 255 255 255
@@ -5783,19 +5693,19 @@ Show # 国服市集分档 - Vorana's Siege（18.6D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Uhtred's Omen（5.92D/件）
+Show # 国服市集分档 - Uhtred's Omen（4.29D/件）
     Class "Support Gem"
     BaseType == "Uhtred's Omen"
-    SetTextColor 255 255 255
-    SetBackgroundColor 255 40 0 220
-    SetBorderColor 255 40 0 220
+    SetTextColor 255 0 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 0 0
     SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
-    MinimapIcon 0 Red Diamond
-    PlayEffect Red
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Diamond
+    PlayEffect Orange
 
-Show # 国服市集分档 - Olroth's Conviction（0.792D/件）
+Show # 国服市集分档 - Olroth's Conviction（0.333D/件）
     Class "Support Gem"
     BaseType == "Olroth's Conviction"
     SetTextColor 0 0 255
@@ -5807,7 +5717,7 @@ Show # 国服市集分档 - Olroth's Conviction（0.792D/件）
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Atalui's Bloodletting（6.23D/件）
+Show # 国服市集分档 - Atalui's Bloodletting（6.96D/件）
     Class "Support Gem"
     BaseType == "Atalui's Bloodletting"
     SetTextColor 255 255 255
@@ -5819,19 +5729,7 @@ Show # 国服市集分档 - Atalui's Bloodletting（6.23D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Esh's Radiance（14.3D/件）
-    Class "Support Gem"
-    BaseType == "Esh's Radiance"
-    SetTextColor 255 255 255
-    SetBackgroundColor 255 40 0 220
-    SetBorderColor 255 40 0 220
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
-    MinimapIcon 0 Red Diamond
-    PlayEffect Red
-
-Show # 国服市集分档 - Xoph's Pyre（13.5D/件）
+Show # 国服市集分档 - Xoph's Pyre（51.8D/件）
     Class "Support Gem"
     BaseType == "Xoph's Pyre"
     SetTextColor 255 255 255
@@ -5843,7 +5741,19 @@ Show # 国服市集分档 - Xoph's Pyre（13.5D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Breachlord's Rift（2.58D/件）
+Show # 国服市集分档 - Esh's Radiance（21.7D/件）
+    Class "Support Gem"
+    BaseType == "Esh's Radiance"
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
+    SetFontSize 45
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Diamond
+    PlayEffect Red
+
+Show # 国服市集分档 - Breachlord's Rift（3.08D/件）
     Class "Support Gem"
     BaseType == "Breachlord's Rift"
     SetTextColor 255 0 0
@@ -5879,7 +5789,7 @@ Show # 技能类 - 血脉技能石 - 高价血脉辅助技能
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Khatal's Rejuvenation（5.57D/件）
+Show # 国服市集分档 - Khatal's Rejuvenation（69.1D/件）
     Class "Support Gem"
     BaseType == "Khatal's Rejuvenation"
     SetTextColor 255 255 255
@@ -5891,67 +5801,43 @@ Show # 国服市集分档 - Khatal's Rejuvenation（5.57D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Arbiter's Ignition（4.62D/件）
+Show # 国服市集分档 - Arbiter's Ignition（9.14D/件）
     Class "Support Gem"
     BaseType == "Arbiter's Ignition"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
     SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Diamond
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Diamond
+    PlayEffect Red
 
-Show # 国服市集分档 - Sione's Temper（1.09D/件）
-    Class "Support Gem"
-    BaseType == "Sione's Temper"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Diamond
-    PlayEffect Orange
-
-Show # 国服市集分档 - Esh's Prowess（0.848D/件）
-    Class "Support Gem"
-    BaseType == "Esh's Prowess"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-    MinimapIcon 1 Pink Diamond
-    PlayEffect Pink
-
-Show # 国服市集分档 - Mórrigan's Insight（0.466D/件）
+Show # 国服市集分档 - Mórrigan's Insight（8.15D/件）
     Class "Support Gem"
     BaseType == "Mórrigan's Insight"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetTextColor 255 255 255
+    SetBackgroundColor 255 40 0 220
+    SetBorderColor 255 40 0 220
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-    MinimapIcon 1 Pink Diamond
-    PlayEffect Pink
+    CustomAlertSound "文子过滤音效\恭喜发财.mp3"
+    MinimapIcon 0 Red Diamond
+    PlayEffect Red
 
-Show # 国服市集分档 - Medved's Felling（0.459D/件）
+Show # 国服市集分档 - Esh's Prowess（3D/件）
     Class "Support Gem"
-    BaseType == "Medved's Felling"
-    SetTextColor 0 0 255
+    BaseType == "Esh's Prowess"
+    SetTextColor 255 0 0
     SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
+    SetBorderColor 255 0 0
+    SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-    MinimapIcon 1 Pink Diamond
-    PlayEffect Pink
+    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
+    MinimapIcon 0 Orange Diamond
+    PlayEffect Orange
 
-Show # 国服市集分档 - Zerphi's Infamy（0.371D/件）
+Show # 国服市集分档 - Zerphi's Infamy（0.406D/件）
     Class "Support Gem"
     BaseType == "Zerphi's Infamy"
     SetTextColor 0 0 255
@@ -5963,9 +5849,21 @@ Show # 国服市集分档 - Zerphi's Infamy（0.371D/件）
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Amanamu's Tithe（0.33D/件）
+Show # 国服市集分档 - Amanamu's Tithe（0.333D/件）
     Class "Support Gem"
     BaseType == "Amanamu's Tithe"
+    SetTextColor 0 0 255
+    SetBackgroundColor 255 255 255
+    SetBorderColor 0 0 255
+    SetFontSize 50
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\技能宝石.mp3"
+    MinimapIcon 1 Pink Diamond
+    PlayEffect Pink
+
+Show # 国服市集分档 - Medved's Felling（0.304D/件）
+    Class "Support Gem"
+    BaseType == "Medved's Felling"
     SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
     SetBorderColor 0 0 255
@@ -5985,59 +5883,9 @@ Show # 国服市集分档 - Atziri's Allure（0.212D/件）
     DisableDropSound True
     CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
-Show # 国服市集分档 - Breachlord's Amalgam（0.2D/件）
+Show # 国服市集分档 - Sione's Temper（0.158D/件）
     Class "Support Gem"
-    BaseType == "Breachlord's Amalgam"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-
-Show # 国服市集分档 - Arbiter's Reach（0.0892D/件）
-    Class "Support Gem"
-    BaseType == "Arbiter's Reach"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-
-Show # 国服市集分档 - Uhtred's Rite（0.081D/件）
-    Class "Support Gem"
-    BaseType == "Uhtred's Rite"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-
-Show # 国服市集分档 - Uhtred's Constellation（0.0783D/件）
-    Class "Support Gem"
-    BaseType == "Uhtred's Constellation"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-
-Show # 国服市集分档 - Zarokh's Revolt（0.0732D/件）
-    Class "Support Gem"
-    BaseType == "Zarokh's Revolt"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-
-Show # 国服市集分档 - Styrn's Ferocity（0.0588D/件）
-    Class "Support Gem"
-    BaseType == "Styrn's Ferocity"
+    BaseType == "Sione's Temper"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -6057,7 +5905,7 @@ Show # 技能类 - 血脉技能石 - 有价血脉辅助技能
     MinimapIcon 0 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Vilenta's Propulsion（0.00642D/件）
+Show # 国服市集分档 - Vilenta's Propulsion（0.0071D/件）
     Class "Support Gem"
     BaseType == "Vilenta's Propulsion"
     SetTextColor 0 0 0
@@ -6067,7 +5915,7 @@ Show # 国服市集分档 - Vilenta's Propulsion（0.00642D/件）
     DisableDropSound True
     CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
-Show # 国服市集分档 - Uruk's Smelting（0.0292D/件）
+Show # 国服市集分档 - Uruk's Smelting（5.55e-05D/件）
     Class "Support Gem"
     BaseType == "Uruk's Smelting"
     SetTextColor 0 0 0
@@ -6077,7 +5925,7 @@ Show # 国服市集分档 - Uruk's Smelting（0.0292D/件）
     DisableDropSound True
     CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
-Show # 国服市集分档 - Ratha's Assault（0.00181D/件）
+Show # 国服市集分档 - Ratha's Assault（0.00111D/件）
     Class "Support Gem"
     BaseType == "Ratha's Assault"
     SetTextColor 0 0 0
@@ -6087,7 +5935,7 @@ Show # 国服市集分档 - Ratha's Assault（0.00181D/件）
     DisableDropSound True
     CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
-Show # 国际服市集分档 - Romira's Requital（0.0224D/件）
+Show # 国服市集分档 - Romira's Requital（0.000318D/件）
     Class "Support Gem"
     BaseType == "Romira's Requital"
     SetTextColor 0 0 0
@@ -6097,7 +5945,7 @@ Show # 国际服市集分档 - Romira's Requital（0.0224D/件）
     DisableDropSound True
     CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
-Show # 国服市集分档 - Daresso's Passion（0.0303D/件）
+Show # 国服市集分档 - Daresso's Passion（0.0187D/件）
     Class "Support Gem"
     BaseType == "Daresso's Passion"
     SetTextColor 0 0 0
@@ -6107,7 +5955,7 @@ Show # 国服市集分档 - Daresso's Passion（0.0303D/件）
     DisableDropSound True
     CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
-Show # 国服市集分档 - Tecrod's Revenge（0.5D/件）
+Show # 国服市集分档 - Tecrod's Revenge（0.487D/件）
     Class "Support Gem"
     BaseType == "Tecrod's Revenge"
     SetTextColor 0 0 255
@@ -6119,7 +5967,7 @@ Show # 国服市集分档 - Tecrod's Revenge（0.5D/件）
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Kulemak's Dominion（0.33D/件）
+Show # 国服市集分档 - Kulemak's Dominion（0.25D/件）
     Class "Support Gem"
     BaseType == "Kulemak's Dominion"
     SetTextColor 0 0 255
@@ -6130,46 +5978,6 @@ Show # 国服市集分档 - Kulemak's Dominion（0.33D/件）
     CustomAlertSound "文子过滤音效\技能宝石.mp3"
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
-
-Show # 国服市集分档 - Doedre's Undoing（0.147D/件）
-    Class "Support Gem"
-    BaseType == "Doedre's Undoing"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-
-Show # 国服市集分档 - Kalisa's Crescendo（0.0813D/件）
-    Class "Support Gem"
-    BaseType == "Kalisa's Crescendo"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-
-Show # 国服市集分档 - Zarokh's Refrain（0.0723D/件）
-    Class "Support Gem"
-    BaseType == "Zarokh's Refrain"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-
-Show # 国服市集分档 - Kaom's Madness（0.0568D/件）
-    Class "Support Gem"
-    BaseType == "Kaom's Madness"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
 Show # 技能类 - 血脉技能石 - 全部血脉辅助技能
     Class "Support Gem"
@@ -6183,7 +5991,7 @@ Show # 技能类 - 血脉技能石 - 全部血脉辅助技能
     MinimapIcon 0 Cyan Diamond
     PlayEffect Cyan
 
-Show # 国服市集分档 - Bhatair's Vengeance（0.00181D/件）
+Show # 国服市集分档 - Bhatair's Vengeance（0.00123D/件）
     Class "Support Gem"
     BaseType == "Bhatair's Vengeance"
     SetTextColor 0 0 0
@@ -6193,7 +6001,7 @@ Show # 国服市集分档 - Bhatair's Vengeance（0.00181D/件）
     DisableDropSound True
     CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
-Show # 国服市集分档 - Xibaqua's Rending（0.0638D/件）
+Show # 国服市集分档 - Xibaqua's Rending（0.153D/件）
     Class "Support Gem"
     BaseType == "Xibaqua's Rending"
     SetTextColor 255 128 0
@@ -6215,9 +6023,9 @@ Show # 技能类 - 血脉技能石 - 0.4新增血脉辅助技能
     MinimapIcon 0 Cyan Diamond
     PlayEffect Cyan
 
-Show # 国服市集分档 - Tangmazu's Thurible（0.0727D/件）
+Show # 国服市集分档 - Trickster's Shard（0.106D/件）
     Class "Support Gem"
-    BaseType == "Tangmazu's Thurible"
+    BaseType == "Trickster's Shard"
     SetTextColor 255 128 0
     SetBackgroundColor 255 255 255
     SetBorderColor 255 128 0
@@ -6237,7 +6045,7 @@ Show # 技能类 - 血脉技能石 - 0.5新增血脉辅助技能
     MinimapIcon 0 Cyan Diamond
     PlayEffect Cyan
 
-Show # 国服市集分档 - Silas' Hunger（64.5D/件）
+Show # 国服市集分档 - Silas' Hunger（96.8D/件）
     Class "Support Gem"
     BaseType == "Silas' Hunger"
     SetTextColor 255 255 255
@@ -6249,7 +6057,7 @@ Show # 国服市集分档 - Silas' Hunger（64.5D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Lundara's Gale（9.04D/件）
+Show # 国服市集分档 - Lundara's Gale（38.1D/件）
     Class "Support Gem"
     BaseType == "Lundara's Gale"
     SetTextColor 255 255 255
@@ -6261,7 +6069,7 @@ Show # 国服市集分档 - Lundara's Gale（9.04D/件）
     MinimapIcon 0 Red Diamond
     PlayEffect Red
 
-Show # 国服市集分档 - Hyrri's Draw（1D/件）
+Show # 国服市集分档 - Hyrri's Draw（2D/件）
     Class "Support Gem"
     BaseType == "Hyrri's Draw"
     SetTextColor 255 0 0
@@ -6285,9 +6093,21 @@ Show # 国服市集分档 - Sevira's Devotion（0.5D/件）
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Greatwolf's Bane（0.5D/件）
+Show # 国服市集分档 - Meginord's Pride（0.5D/件）
     Class "Support Gem"
-    BaseType == "Greatwolf's Bane"
+    BaseType == "Meginord's Pride"
+    SetTextColor 0 0 255
+    SetBackgroundColor 255 255 255
+    SetBorderColor 0 0 255
+    SetFontSize 50
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\技能宝石.mp3"
+    MinimapIcon 1 Pink Diamond
+    PlayEffect Pink
+
+Show # 国服市集分档 - Solerai's Spite（0.5D/件）
+    Class "Support Gem"
+    BaseType == "Solerai's Spite"
     SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
     SetBorderColor 0 0 255
@@ -6309,7 +6129,7 @@ Show # 国服市集分档 - Viridi's Lead（0.5D/件）
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Darktongue's Reproach（0.458D/件）
+Show # 国服市集分档 - Darktongue's Reproach（0.423D/件）
     Class "Support Gem"
     BaseType == "Darktongue's Reproach"
     SetTextColor 0 0 255
@@ -6321,9 +6141,9 @@ Show # 国服市集分档 - Darktongue's Reproach（0.458D/件）
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Meginord's Pride（0.33D/件）
+Show # 国服市集分档 - Ngamahu's Fire（0.345D/件）
     Class "Support Gem"
-    BaseType == "Meginord's Pride"
+    BaseType == "Ngamahu's Fire"
     SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
     SetBorderColor 0 0 255
@@ -6333,9 +6153,9 @@ Show # 国服市集分档 - Meginord's Pride（0.33D/件）
     MinimapIcon 1 Pink Diamond
     PlayEffect Pink
 
-Show # 国服市集分档 - Ngamahu's Fire（0.25D/件）
+Show # 国服市集分档 - Greatwolf's Bane（0.333D/件）
     Class "Support Gem"
-    BaseType == "Ngamahu's Fire"
+    BaseType == "Greatwolf's Bane"
     SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
     SetBorderColor 0 0 255
@@ -6348,18 +6168,6 @@ Show # 国服市集分档 - Ngamahu's Fire（0.25D/件）
 Show # 国服市集分档 - Sevira's Malice（0.25D/件）
     Class "Support Gem"
     BaseType == "Sevira's Malice"
-    SetTextColor 0 0 255
-    SetBackgroundColor 255 255 255
-    SetBorderColor 0 0 255
-    SetFontSize 50
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\技能宝石.mp3"
-    MinimapIcon 1 Pink Diamond
-    PlayEffect Pink
-
-Show # 国服市集分档 - Solerai's Spite（0.25D/件）
-    Class "Support Gem"
-    BaseType == "Solerai's Spite"
     SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
     SetBorderColor 0 0 255
@@ -10377,31 +10185,29 @@ Show # 全局设置 - 活动通货 福袋等
     CustomAlertSound "文子过滤音效\活动通货.mp3"
     PlayEffect Red
 
-Show # 国服市集分档 - Sin's Lament（3D/件）
-    Class "Support Gem"
-    BaseType == "Sin's Lament"
-    SetTextColor 255 0 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
-    SetFontSize 45
-    DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Diamond
-    PlayEffect Orange
-
-Show # 国服市集分档 - Innocence's Ambition（1D/件）
+Show # 国服市集分档 - Innocence's Ambition（0.25D/件）
     Class "Support Gem"
     BaseType == "Innocence's Ambition"
-    SetTextColor 255 0 0
+    SetTextColor 0 0 255
     SetBackgroundColor 255 255 255
-    SetBorderColor 255 0 0
+    SetBorderColor 0 0 255
+    SetFontSize 50
+    DisableDropSound True
+    CustomAlertSound "文子过滤音效\技能宝石.mp3"
+    MinimapIcon 1 Pink Diamond
+    PlayEffect Pink
+
+Show # 国服市集分档 - Sin's Lament（0.2D/件）
+    Class "Support Gem"
+    BaseType == "Sin's Lament"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
     SetFontSize 45
     DisableDropSound True
-    CustomAlertSound "文子过滤音效\财源滚滚.mp3"
-    MinimapIcon 0 Orange Diamond
-    PlayEffect Orange
+    CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
-Show # 国服市集分档 - Sacred Bloom（0.208D/件）
+Show # 国服市集分档 - Sacred Bloom（0.167D/件）
     Class "Augment"
     BaseType == "Sacred Bloom"
     SetTextColor 255 128 0
@@ -10410,16 +10216,7 @@ Show # 国服市集分档 - Sacred Bloom（0.208D/件）
     SetFontSize 45
     DisableDropSound True
 
-Show # 国服市集分档 - Shattered Triskelion（0.0943D/件）
-    Class "Stackable Currency"
-    BaseType == "Shattered Triskelion"
-    SetTextColor 255 128 0
-    SetBackgroundColor 255 255 255
-    SetBorderColor 255 128 0
-    SetFontSize 45
-    DisableDropSound True
-
-Show # 国服市集分档 - Hayoxi's Fulmination（0.0716D/件）
+Show # 国服市集分档 - Hayoxi's Fulmination（0.113D/件）
     Class "Support Gem"
     BaseType == "Hayoxi's Fulmination"
     SetTextColor 255 128 0
@@ -10429,7 +10226,25 @@ Show # 国服市集分档 - Hayoxi's Fulmination（0.0716D/件）
     DisableDropSound True
     CustomAlertSound "文子过滤音效\技能宝石.mp3"
 
-Show # 国服市集分档 - Preserved Vertebrae（0.0578D/件）
+Show # 国服市集分档 - Shattered Triskelion（0.101D/件）
+    Class "Stackable Currency"
+    BaseType == "Shattered Triskelion"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Bloodbound Essence（0.0815D/件）
+    Class "Stackable Currency"
+    BaseType == "Bloodbound Essence"
+    SetTextColor 255 128 0
+    SetBackgroundColor 255 255 255
+    SetBorderColor 255 128 0
+    SetFontSize 45
+    DisableDropSound True
+
+Show # 国服市集分档 - Preserved Vertebrae（0.0599D/件）
     Class "Stackable Currency"
     BaseType == "Preserved Vertebrae"
     SetTextColor 255 128 0
